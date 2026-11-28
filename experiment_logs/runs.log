@@ -1,0 +1,3 @@
+[2026-11-28T09:39:21.062397+00:00] START run=sft_readable_log_smoke_20261128 steps=1 sample_limit=0 seq=1536 lr=3e-06 gpu=None
+[2026-11-28T09:39:22.822011+00:00] STEP 1 loss=1.828646 grad_norm=120.2596 seconds=0.412
+[2026-11-28T09:39:24.081821+00:00] DONE steps=1 loss=1.828646 time=0.43s peak_mem=1294.50MiB checkpoint=f0d5ff23d5185f8579f259a632ad462f07f1d44f56d6abda014b7340cf9359bb

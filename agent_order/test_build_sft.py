@@ -5,9 +5,15 @@ import unittest
 from .build_sft import audit_splits, export_sample, fingerprint, group_key, group_split, select_tasks
 from .protocol import PROTOCOL, parse_response
 from .tasks import generate_tasks
+from dataset.lm_dataset import post_processing_chat
 
 
 class DataTests(unittest.TestCase):
+    def test_think_preprocessing_can_be_held_aligned_with_evaluation(self):
+        prompt = "<think>\n\n</think>\n\nanswer"
+        self.assertEqual(post_processing_chat(prompt, remove_empty_think=False), prompt)
+        self.assertEqual(post_processing_chat(prompt, remove_empty_think=True), "answer")
+
     def test_all_families_replayed_and_exported(self):
         for task in generate_tasks(6):
             with self.subTest(family=task.family):
