@@ -1,0 +1,45 @@
+{"step": 100, "loss": 0.01781119592487812, "grad_norm": 3.3706626892089844, "seconds": 0.11244548298418522}
+{"step": 200, "loss": 0.006124379578977823, "grad_norm": 0.9996798038482666, "seconds": 0.10783206764608622}
+{"step": 300, "loss": 0.03443264961242676, "grad_norm": 2.2677981853485107, "seconds": 0.10696168430149555}
+{"step": 400, "loss": 0.016379278153181076, "grad_norm": 1.047216773033142, "seconds": 0.10878164786845446}
+{"step": 500, "loss": 0.0039383224211633205, "grad_norm": 0.5602165460586548, "seconds": 0.10923949629068375}
+{"step": 600, "loss": 0.009531362913548946, "grad_norm": 2.2275984287261963, "seconds": 0.10735618602484465}
+{"step": 700, "loss": 0.010626143775880337, "grad_norm": 0.9958422183990479, "seconds": 0.10840070061385632}
+{"step": 800, "loss": 0.011212448589503765, "grad_norm": 0.8058189749717712, "seconds": 0.10950070340186357}
+{"step": 900, "loss": 0.0036562932655215263, "grad_norm": 0.667536199092865, "seconds": 0.10899141151458025}
+{"step": 1000, "loss": 0.006501845084130764, "grad_norm": 0.6337780356407166, "seconds": 0.10767611023038626}
+{
+  "base_weight_sha256": "5b8c49f6c9d965092e651cafeeaeb8705558632b3fd4ac8ab319cbc5a3cbc4a0",
+  "training_data_sha256": "f74a4a75c4196a0130c3e641416a813235bb3df24a292c17ba7eb4428e0aba2c",
+  "steps": 1000,
+  "log_interval": 100,
+  "checkpoint_steps": [],
+  "batch_size": 4,
+  "accumulation_steps": 1,
+  "effective_batch_size": 4,
+  "loss_normalization": "supervised shifted tokens across the whole accumulation group",
+  "sampler_seed": 20261204,
+  "processed_samples": 4000,
+  "processed_padded_tokens": 6144000,
+  "supervised_tokens": 530580,
+  "skipped_updates": 0,
+  "samples_per_second": 36.62008597049212,
+  "padded_tokens_per_second": 56248.4520506759,
+  "max_seq_len": 1536,
+  "sample_count": 10000,
+  "fixed_order": false,
+  "dtype": "fp16 autocast with GradScaler",
+  "learning_rate": 3e-06,
+  "remove_empty_think": false,
+  "loss_first": 1.3718740940093994,
+  "loss_last": 0.006501845084130764,
+  "loss_mean": 0.01650284973096859,
+  "seconds_total": 109.22967256885022,
+  "seconds_per_step_mean": 0.10901142982020974,
+  "seconds_per_step_median": 0.10824394878000021,
+  "peak_torch_allocated_bytes": 3974344192,
+  "peak_torch_allocated_mib": 3790.23,
+  "checkpoint_sha256": "23ce87a61b424d77561ffa14bb5502135f08e00bcae9b17625a34ce8e4bd691d",
+  "strict_reload": true,
+  "tied_embeddings_after_reload": true
+}

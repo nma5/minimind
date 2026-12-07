@@ -1,0 +1,41 @@
+{
+  "source": "real_model_development_baseline",
+  "tasks": 100,
+  "successes": 57,
+  "success_rate": 0.57,
+  "termination_counts": {
+    "final_response": 100
+  },
+  "first_error_counts": {
+    "wrong_target": 15,
+    "final_result_mismatch": 15,
+    "state_mismatch": 13
+  },
+  "by_family": {
+    "already_cancelled": {
+      "tasks": 16,
+      "successes": 6
+    },
+    "cancel_by_attributes": {
+      "tasks": 17,
+      "successes": 7
+    },
+    "detail_by_id": {
+      "tasks": 17,
+      "successes": 17
+    },
+    "recover_query_timeout": {
+      "tasks": 16,
+      "successes": 8
+    },
+    "reject_shipped": {
+      "tasks": 17,
+      "successes": 12
+    },
+    "shipping_by_attributes": {
+      "tasks": 17,
+      "successes": 7
+    }
+  },
+  "peak_cuda_allocated_bytes": 191364608
+}

@@ -1,0 +1,13 @@
+{
+  "status": "promising_development_candidate_requires_robustness_validation",
+  "recorded_at_utc": "2026-12-06T06:42:28.626587+00:00",
+  "weight": "/mnt/data0/lh/projects/minimind/agent_order/artifacts/seed_replication_20261205/n10000/training/order_sft_pilot_768.pth",
+  "sha256": "d2c34d05956a8f18be6841983bd421aee6e2989a77491cb6ea639434c94f2b8c",
+  "training_seed": 20261205,
+  "data_pool": 10000,
+  "old_validation_successes": 98,
+  "fresh_validation_successes": 100,
+  "test_used": false,
+  "historical_candidates_preserved": true,
+  "caveat": "training seed and driver runtime both differ from first run; no claim of statistical significance"
+}

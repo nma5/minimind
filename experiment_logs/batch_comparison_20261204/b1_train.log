@@ -1,0 +1,40 @@
+{"step": 50, "loss": 0.017955513908518007, "grad_norm": 1.2853546142578125, "seconds": 0.21326302643865347}
+{"step": 100, "loss": 0.009943773029531444, "grad_norm": 0.6469695568084717, "seconds": 0.18429632019251585}
+{"step": 150, "loss": 0.011593880766257269, "grad_norm": 0.8112188577651978, "seconds": 0.1778283193707466}
+{"step": 200, "loss": 0.018360558695097166, "grad_norm": 1.4707640409469604, "seconds": 0.19325508829206228}
+{"step": 250, "loss": 0.00032212397196101103, "grad_norm": 0.06534533202648163, "seconds": 0.18952922243624926}
+{"step": 300, "loss": 0.0017411402788613333, "grad_norm": 0.26090455055236816, "seconds": 0.18929161597043276}
+{
+  "base_weight_sha256": "6e09b97ae6bfb3e36a550d4c0e62b44d19d1f56ef7874fd7799adebef92eee88",
+  "training_data_sha256": "698d735075922c796a2af553de1c0500b1f2dfc54445ffc33b5c1640724f0879",
+  "steps": 300,
+  "log_interval": 50,
+  "batch_size": 1,
+  "accumulation_steps": 4,
+  "effective_batch_size": 4,
+  "loss_normalization": "supervised shifted tokens across the whole accumulation group",
+  "sampler_seed": 20261204,
+  "processed_samples": 1200,
+  "processed_padded_tokens": 1843200,
+  "supervised_tokens": 158620,
+  "skipped_updates": 0,
+  "samples_per_second": 20.030151945475385,
+  "padded_tokens_per_second": 30766.313388250193,
+  "max_seq_len": 1536,
+  "sample_count": 1000,
+  "fixed_order": false,
+  "dtype": "fp16 autocast with GradScaler",
+  "learning_rate": 3e-06,
+  "remove_empty_think": false,
+  "loss_first": 0.003283566873153122,
+  "loss_last": 0.0017411402788613333,
+  "loss_mean": 0.008124342860913654,
+  "seconds_total": 59.90968032926321,
+  "seconds_per_step_mean": 0.1993847727092604,
+  "seconds_per_step_median": 0.19542362168431282,
+  "peak_torch_allocated_bytes": 1970452992,
+  "peak_torch_allocated_mib": 1879.17,
+  "checkpoint_sha256": "53db71934d1409c6d87bd54453f0f6caade3358c4b41e4a8e92b8718e12e0c3a",
+  "strict_reload": true,
+  "tied_embeddings_after_reload": true
+}

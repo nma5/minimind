@@ -1,0 +1,47 @@
+{"step": 50, "loss": 0.003744275774806738, "grad_norm": 0.3681964874267578, "seconds": 0.1065728971734643}
+{"step": 100, "loss": 0.0027501597069203854, "grad_norm": 0.3684491217136383, "seconds": 0.10715415608137846}
+{"step": 150, "loss": 0.016570739448070526, "grad_norm": 1.5201257467269897, "seconds": 0.1059343395754695}
+{"step": 200, "loss": 0.002284769434481859, "grad_norm": 0.4870991110801697, "seconds": 0.10618627443909645}
+{"step": 250, "loss": 0.010728429071605206, "grad_norm": 1.619270920753479, "seconds": 0.10722302179783583}
+{"step": 300, "loss": 0.01370085496455431, "grad_norm": 1.3744796514511108, "seconds": 0.10879436414688826}
+{
+  "base_weight_sha256": "6e09b97ae6bfb3e36a550d4c0e62b44d19d1f56ef7874fd7799adebef92eee88",
+  "training_data_sha256": "a0fa4c8f27b56476fc7629763dfd4a16238483e0671f194565ffce74abacac15",
+  "steps": 300,
+  "log_interval": 50,
+  "checkpoint_steps": [
+    25,
+    50,
+    100,
+    200,
+    300
+  ],
+  "batch_size": 4,
+  "accumulation_steps": 1,
+  "effective_batch_size": 4,
+  "loss_normalization": "supervised shifted tokens across the whole accumulation group",
+  "sampler_seed": 20261204,
+  "processed_samples": 1200,
+  "processed_padded_tokens": 1843200,
+  "supervised_tokens": 158318,
+  "skipped_updates": 0,
+  "samples_per_second": 35.04022870305345,
+  "padded_tokens_per_second": 53821.791287890104,
+  "max_seq_len": 1536,
+  "sample_count": 1200,
+  "fixed_order": true,
+  "dtype": "fp16 autocast with GradScaler",
+  "learning_rate": 1e-06,
+  "remove_empty_think": false,
+  "loss_first": 0.008411582559347153,
+  "loss_last": 0.01370085496455431,
+  "loss_mean": 0.006593754016794264,
+  "seconds_total": 34.246351819485426,
+  "seconds_per_step_mean": 0.10866411864447097,
+  "seconds_per_step_median": 0.10675296746194363,
+  "peak_torch_allocated_bytes": 3974344192,
+  "peak_torch_allocated_mib": 3790.23,
+  "checkpoint_sha256": "51de343726f2f6169451e7a1f20c947938f525651fbfb4c28104234da5688571",
+  "strict_reload": true,
+  "tied_embeddings_after_reload": true
+}

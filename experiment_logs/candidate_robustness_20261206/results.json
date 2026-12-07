@@ -1,0 +1,513 @@
+{
+  "conditions": {
+    "validation200_spaced": {
+      "tasks": 200,
+      "successes": 198,
+      "correct_first_entity": 198,
+      "termination_counts": {
+        "final_response": 200
+      },
+      "first_errors": {
+        "final_result_mismatch": 1,
+        "wrong_target": 1
+      },
+      "executed_calls": 464,
+      "total_new_tokens": 21721,
+      "by_family": {
+        "already_cancelled": {
+          "tasks": 32,
+          "successes": 32
+        },
+        "cancel_by_attributes": {
+          "tasks": 34,
+          "successes": 34
+        },
+        "detail_by_id": {
+          "tasks": 34,
+          "successes": 34
+        },
+        "recover_query_timeout": {
+          "tasks": 32,
+          "successes": 31
+        },
+        "reject_shipped": {
+          "tasks": 34,
+          "successes": 34
+        },
+        "shipping_by_attributes": {
+          "tasks": 34,
+          "successes": 33
+        }
+      },
+      "old_validation": {
+        "tasks": 100,
+        "successes": 98,
+        "correct_first_entity": 98,
+        "termination_counts": {
+          "final_response": 100
+        },
+        "first_errors": {
+          "final_result_mismatch": 1,
+          "wrong_target": 1
+        },
+        "executed_calls": 232,
+        "total_new_tokens": 10856,
+        "by_family": {
+          "already_cancelled": {
+            "tasks": 16,
+            "successes": 16
+          },
+          "cancel_by_attributes": {
+            "tasks": 17,
+            "successes": 17
+          },
+          "detail_by_id": {
+            "tasks": 17,
+            "successes": 17
+          },
+          "recover_query_timeout": {
+            "tasks": 16,
+            "successes": 15
+          },
+          "reject_shipped": {
+            "tasks": 17,
+            "successes": 17
+          },
+          "shipping_by_attributes": {
+            "tasks": 17,
+            "successes": 16
+          }
+        }
+      },
+      "fresh_validation": {
+        "tasks": 100,
+        "successes": 100,
+        "correct_first_entity": 100,
+        "termination_counts": {
+          "final_response": 100
+        },
+        "first_errors": {},
+        "executed_calls": 232,
+        "total_new_tokens": 10865,
+        "by_family": {
+          "already_cancelled": {
+            "tasks": 16,
+            "successes": 16
+          },
+          "cancel_by_attributes": {
+            "tasks": 17,
+            "successes": 17
+          },
+          "detail_by_id": {
+            "tasks": 17,
+            "successes": 17
+          },
+          "recover_query_timeout": {
+            "tasks": 16,
+            "successes": 16
+          },
+          "reject_shipped": {
+            "tasks": 17,
+            "successes": 17
+          },
+          "shipping_by_attributes": {
+            "tasks": 17,
+            "successes": 17
+          }
+        }
+      }
+    },
+    "validation200_compact": {
+      "tasks": 200,
+      "successes": 199,
+      "correct_first_entity": 199,
+      "termination_counts": {
+        "final_response": 200
+      },
+      "first_errors": {
+        "final_result_mismatch": 1
+      },
+      "executed_calls": 464,
+      "total_new_tokens": 21721,
+      "by_family": {
+        "already_cancelled": {
+          "tasks": 32,
+          "successes": 32
+        },
+        "cancel_by_attributes": {
+          "tasks": 34,
+          "successes": 34
+        },
+        "detail_by_id": {
+          "tasks": 34,
+          "successes": 34
+        },
+        "recover_query_timeout": {
+          "tasks": 32,
+          "successes": 32
+        },
+        "reject_shipped": {
+          "tasks": 34,
+          "successes": 34
+        },
+        "shipping_by_attributes": {
+          "tasks": 34,
+          "successes": 33
+        }
+      },
+      "old_validation": {
+        "tasks": 100,
+        "successes": 99,
+        "correct_first_entity": 99,
+        "termination_counts": {
+          "final_response": 100
+        },
+        "first_errors": {
+          "final_result_mismatch": 1
+        },
+        "executed_calls": 232,
+        "total_new_tokens": 10856,
+        "by_family": {
+          "already_cancelled": {
+            "tasks": 16,
+            "successes": 16
+          },
+          "cancel_by_attributes": {
+            "tasks": 17,
+            "successes": 17
+          },
+          "detail_by_id": {
+            "tasks": 17,
+            "successes": 17
+          },
+          "recover_query_timeout": {
+            "tasks": 16,
+            "successes": 16
+          },
+          "reject_shipped": {
+            "tasks": 17,
+            "successes": 17
+          },
+          "shipping_by_attributes": {
+            "tasks": 17,
+            "successes": 16
+          }
+        }
+      },
+      "fresh_validation": {
+        "tasks": 100,
+        "successes": 100,
+        "correct_first_entity": 100,
+        "termination_counts": {
+          "final_response": 100
+        },
+        "first_errors": {},
+        "executed_calls": 232,
+        "total_new_tokens": 10865,
+        "by_family": {
+          "already_cancelled": {
+            "tasks": 16,
+            "successes": 16
+          },
+          "cancel_by_attributes": {
+            "tasks": 17,
+            "successes": 17
+          },
+          "detail_by_id": {
+            "tasks": 17,
+            "successes": 17
+          },
+          "recover_query_timeout": {
+            "tasks": 16,
+            "successes": 16
+          },
+          "reject_shipped": {
+            "tasks": 17,
+            "successes": 17
+          },
+          "shipping_by_attributes": {
+            "tasks": 17,
+            "successes": 17
+          }
+        }
+      }
+    },
+    "permutation120_spaced": {
+      "tasks": 120,
+      "successes": 119,
+      "correct_first_entity": 119,
+      "termination_counts": {
+        "final_response": 120
+      },
+      "first_errors": {
+        "final_result_mismatch": 1
+      },
+      "executed_calls": 270,
+      "total_new_tokens": 12144,
+      "by_family": {
+        "already_cancelled": {
+          "tasks": 30,
+          "successes": 30
+        },
+        "cancel_by_attributes": {
+          "tasks": 30,
+          "successes": 30
+        },
+        "reject_shipped": {
+          "tasks": 30,
+          "successes": 30
+        },
+        "shipping_by_attributes": {
+          "tasks": 30,
+          "successes": 29
+        }
+      },
+      "permutation_robustness": {
+        "parents": 20,
+        "all_permutations_success": 19,
+        "entity_choice_changes": 1,
+        "by_target_position": {
+          "1": {
+            "tasks": 40,
+            "successes": 40,
+            "correct_first_entity": 40,
+            "termination_counts": {
+              "final_response": 40
+            },
+            "first_errors": {},
+            "executed_calls": 90,
+            "total_new_tokens": 4048,
+            "by_family": {
+              "already_cancelled": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "cancel_by_attributes": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "reject_shipped": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "shipping_by_attributes": {
+                "tasks": 10,
+                "successes": 10
+              }
+            }
+          },
+          "2": {
+            "tasks": 40,
+            "successes": 40,
+            "correct_first_entity": 40,
+            "termination_counts": {
+              "final_response": 40
+            },
+            "first_errors": {},
+            "executed_calls": 90,
+            "total_new_tokens": 4048,
+            "by_family": {
+              "already_cancelled": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "cancel_by_attributes": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "reject_shipped": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "shipping_by_attributes": {
+                "tasks": 10,
+                "successes": 10
+              }
+            }
+          },
+          "3": {
+            "tasks": 40,
+            "successes": 39,
+            "correct_first_entity": 39,
+            "termination_counts": {
+              "final_response": 40
+            },
+            "first_errors": {
+              "final_result_mismatch": 1
+            },
+            "executed_calls": 90,
+            "total_new_tokens": 4048,
+            "by_family": {
+              "already_cancelled": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "cancel_by_attributes": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "reject_shipped": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "shipping_by_attributes": {
+                "tasks": 10,
+                "successes": 9
+              }
+            }
+          }
+        }
+      }
+    },
+    "permutation120_compact": {
+      "tasks": 120,
+      "successes": 119,
+      "correct_first_entity": 119,
+      "termination_counts": {
+        "final_response": 120
+      },
+      "first_errors": {
+        "final_result_mismatch": 1
+      },
+      "executed_calls": 270,
+      "total_new_tokens": 12144,
+      "by_family": {
+        "already_cancelled": {
+          "tasks": 30,
+          "successes": 30
+        },
+        "cancel_by_attributes": {
+          "tasks": 30,
+          "successes": 30
+        },
+        "reject_shipped": {
+          "tasks": 30,
+          "successes": 30
+        },
+        "shipping_by_attributes": {
+          "tasks": 30,
+          "successes": 29
+        }
+      },
+      "permutation_robustness": {
+        "parents": 20,
+        "all_permutations_success": 19,
+        "entity_choice_changes": 1,
+        "by_target_position": {
+          "1": {
+            "tasks": 40,
+            "successes": 40,
+            "correct_first_entity": 40,
+            "termination_counts": {
+              "final_response": 40
+            },
+            "first_errors": {},
+            "executed_calls": 90,
+            "total_new_tokens": 4048,
+            "by_family": {
+              "already_cancelled": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "cancel_by_attributes": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "reject_shipped": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "shipping_by_attributes": {
+                "tasks": 10,
+                "successes": 10
+              }
+            }
+          },
+          "2": {
+            "tasks": 40,
+            "successes": 40,
+            "correct_first_entity": 40,
+            "termination_counts": {
+              "final_response": 40
+            },
+            "first_errors": {},
+            "executed_calls": 90,
+            "total_new_tokens": 4048,
+            "by_family": {
+              "already_cancelled": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "cancel_by_attributes": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "reject_shipped": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "shipping_by_attributes": {
+                "tasks": 10,
+                "successes": 10
+              }
+            }
+          },
+          "3": {
+            "tasks": 40,
+            "successes": 39,
+            "correct_first_entity": 39,
+            "termination_counts": {
+              "final_response": 40
+            },
+            "first_errors": {
+              "final_result_mismatch": 1
+            },
+            "executed_calls": 90,
+            "total_new_tokens": 4048,
+            "by_family": {
+              "already_cancelled": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "cancel_by_attributes": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "reject_shipped": {
+                "tasks": 10,
+                "successes": 10
+              },
+              "shipping_by_attributes": {
+                "tasks": 10,
+                "successes": 9
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "paired_format_changes": {
+    "validation200": {
+      "spaced_fail_compact_success": [
+        "validation_100563_recover_query_timeout"
+      ],
+      "spaced_success_compact_fail": [],
+      "first_generation_token_differences": 0,
+      "any_generation_token_differences": 1
+    },
+    "permutation120": {
+      "spaced_fail_compact_success": [],
+      "spaced_success_compact_fail": [],
+      "first_generation_token_differences": 0,
+      "any_generation_token_differences": 0
+    }
+  },
+  "spaced_vs_previous_run": {
+    "spaced_fail_compact_success": [],
+    "spaced_success_compact_fail": [],
+    "first_generation_token_differences": 0,
+    "any_generation_token_differences": 0
+  },
+  "all_trace_rescoring_and_tool_replay_verified": true
+}

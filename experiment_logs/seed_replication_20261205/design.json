@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-05",
+  "seed": 20261205,
+  "previous_seed": 20261204,
+  "gpu": 0,
+  "sizes": [
+    1000,
+    10000
+  ],
+  "updates": 2500,
+  "batch_size": 4,
+  "learning_rate": 3e-06,
+  "max_seq_len": 1536,
+  "presentations": 10000,
+  "base_weight": "agent_order/artifacts/weights/full_sft_768.pth",
+  "base_sha256": "5b8c49f6c9d965092e651cafeeaeb8705558632b3fd4ac8ab319cbc5a3cbc4a0",
+  "datasets": {
+    "1000": {
+      "file_sha256": {
+        "train_sft.jsonl": "541011a79ed0825f3a2b73732b3d63d596a6e25852e2aa8392b3a789e5741f7a"
+      },
+      "splits": {
+        "train": {
+          "max_tokens": 1340
+        }
+      },
+      "samples": 1000,
+      "families": {
+        "detail_by_id": 167,
+        "shipping_by_attributes": 167,
+        "cancel_by_attributes": 167,
+        "reject_shipped": 167,
+        "already_cancelled": 166,
+        "recover_query_timeout": 166
+      },
+      "independent_states": 1000,
+      "unique_attribute_groups": 807
+    },
+    "10000": {
+      "file_sha256": {
+        "train_sft.jsonl": "f74a4a75c4196a0130c3e641416a813235bb3df24a292c17ba7eb4428e0aba2c"
+      },
+      "splits": {
+        "train": {
+          "max_tokens": 1340
+        }
+      },
+      "samples": 10000,
+      "families": {
+        "detail_by_id": 1667,
+        "shipping_by_attributes": 1667,
+        "cancel_by_attributes": 1667,
+        "reject_shipped": 1667,
+        "already_cancelled": 1666,
+        "recover_query_timeout": 1666
+      },
+      "independent_states": 10000,
+      "unique_attribute_groups": 2693
+    }
+  },
+  "validation200_sha256": "c8412dad095a87354433675a15d80fe0cfaba625cd66a639f0b4d85240852c8b",
+  "selection": "evaluate predeclared final checkpoints, no early-checkpoint selection",
+  "scope": "training and sampler seed change only; same fixed pools and evaluation tasks",
+  "limitation": "two seeds only, synthetic development sets, no frozen test scoring"
+}

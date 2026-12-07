@@ -1,0 +1,9 @@
+{
+  "trace_rescoring_successes": 198,
+  "all_200_tool_replays_matched": true,
+  "metadata_matches_training_export": true,
+  "badcase_task_ids": [
+    "validation_100097_shipping_by_attributes",
+    "validation_100563_recover_query_timeout"
+  ]
+}

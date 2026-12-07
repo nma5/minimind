@@ -1,0 +1,30 @@
+{
+  "overlaps": {
+    "heldout_group_overlap": 0,
+    "heldout_prompt_overlap": 0,
+    "heldout_state_overlap": 0,
+    "heldout_seed_overlap": 0,
+    "original_exact_sample_overlap": 0
+  },
+  "targeted": {
+    "samples": 300,
+    "min_tokens": 1141,
+    "p50_tokens": 1228,
+    "p95_tokens": 1328,
+    "max_tokens": 1340,
+    "mean_supervised_tokens": 137.71333333333334,
+    "samples_over_1024_tokens": 300,
+    "all_replayed_success": true,
+    "assistant_only_labels_verified": true,
+    "final_answer_preserved": true,
+    "truncated_samples": 0
+  },
+  "families": {
+    "shipping_by_attributes": 50,
+    "cancel_by_attributes": 100,
+    "already_cancelled": 50,
+    "reject_shipped": 50,
+    "recover_query_timeout": 50
+  },
+  "reexecuted_and_matched_samples": 300
+}

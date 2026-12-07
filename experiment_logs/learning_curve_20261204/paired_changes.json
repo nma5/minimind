@@ -1,0 +1,22 @@
+{
+  "improved": [
+    "validation_100032_cancel_by_attributes",
+    "validation_100265_shipping_by_attributes",
+    "validation_100481_shipping_by_attributes",
+    "validation_100483_reject_shipped",
+    "validation_100506_cancel_by_attributes",
+    "validation_100525_reject_shipped",
+    "validation_100695_recover_query_timeout",
+    "validation_100795_reject_shipped"
+  ],
+  "regressed": [
+    "validation_100051_reject_shipped",
+    "validation_100068_cancel_by_attributes",
+    "validation_100172_already_cancelled",
+    "validation_100218_cancel_by_attributes",
+    "validation_100548_cancel_by_attributes",
+    "validation_100863_recover_query_timeout",
+    "validation_100865_shipping_by_attributes",
+    "validation_100967_shipping_by_attributes"
+  ]
+}

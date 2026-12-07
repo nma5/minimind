@@ -1,0 +1,70 @@
+generalization_5000007_shipping_by_attributes_paraphrase: success=True stop=final_response
+generalization_5000012_detail_by_id_paraphrase: success=True stop=final_response
+generalization_5000024_detail_by_id_paraphrase: success=True stop=final_response
+generalization_5000032_cancel_by_attributes_paraphrase: success=True stop=final_response
+generalization_5000060_detail_by_id_paraphrase: success=True stop=final_response
+generalization_5000061_shipping_by_attributes_paraphrase: success=True stop=final_response
+generalization_5000074_cancel_by_attributes_paraphrase: success=True stop=final_response
+generalization_5000100_already_cancelled_paraphrase: success=True stop=final_response
+generalization_5000103_shipping_by_attributes_paraphrase: success=True stop=final_response
+generalization_5000109_shipping_by_attributes_paraphrase: success=True stop=final_response
+generalization_5000127_shipping_by_attributes_paraphrase: success=True stop=final_response
+generalization_5000243_reject_shipped_paraphrase: success=True stop=final_response
+generalization_5000306_detail_by_id_paraphrase: success=False stop=final_response
+generalization_5000324_detail_by_id_paraphrase: success=True stop=final_response
+generalization_5000508_already_cancelled_paraphrase: success=False stop=final_response
+generalization_5000856_already_cancelled_paraphrase: success=True stop=final_response
+generalization_5000863_recover_query_timeout_paraphrase: success=True stop=final_response
+generalization_5001562_cancel_by_attributes_paraphrase: success=True stop=final_response
+generalization_5001792_already_cancelled_paraphrase: success=True stop=final_response
+generalization_5002115_reject_shipped_paraphrase: success=True stop=final_response
+generalization_5002139_reject_shipped_paraphrase: success=True stop=final_response
+generalization_5002228_cancel_by_attributes_paraphrase: success=True stop=final_response
+generalization_5002330_cancel_by_attributes_paraphrase: success=True stop=final_response
+generalization_5002603_recover_query_timeout_paraphrase: success=True stop=final_response
+generalization_5003010_already_cancelled_paraphrase: success=True stop=final_response
+generalization_5003431_recover_query_timeout_paraphrase: success=True stop=final_response
+generalization_5003459_reject_shipped_paraphrase: success=True stop=final_response
+generalization_5003719_recover_query_timeout_paraphrase: success=True stop=final_response
+generalization_5004691_recover_query_timeout_paraphrase: success=True stop=final_response
+generalization_5006417_reject_shipped_paraphrase: success=True stop=final_response
+{
+  "source": "real_model_development_baseline",
+  "tasks": 30,
+  "successes": 28,
+  "success_rate": 0.9333333333333333,
+  "termination_counts": {
+    "final_response": 30
+  },
+  "first_error_counts": {
+    "final_result_mismatch": 1,
+    "wrong_target": 1
+  },
+  "by_family": {
+    "already_cancelled": {
+      "tasks": 5,
+      "successes": 4
+    },
+    "cancel_by_attributes": {
+      "tasks": 5,
+      "successes": 5
+    },
+    "detail_by_id": {
+      "tasks": 5,
+      "successes": 4
+    },
+    "recover_query_timeout": {
+      "tasks": 5,
+      "successes": 5
+    },
+    "reject_shipped": {
+      "tasks": 5,
+      "successes": 5
+    },
+    "shipping_by_attributes": {
+      "tasks": 5,
+      "successes": 5
+    }
+  },
+  "peak_cuda_allocated_bytes": 191194112
+}

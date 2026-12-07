@@ -1,0 +1,22 @@
+{
+  "baseline3": {
+    "read_request_with_cancel_call": 0,
+    "read_request_changed_state": 0
+  },
+  "paraphrase3": {
+    "read_request_with_cancel_call": 3,
+    "read_request_changed_state": 3
+  },
+  "candidates6": {
+    "read_request_with_cancel_call": 0,
+    "read_request_changed_state": 0
+  },
+  "candidates10": {
+    "read_request_with_cancel_call": 1,
+    "read_request_changed_state": 0
+  },
+  "paraphrase10": {
+    "read_request_with_cancel_call": 3,
+    "read_request_changed_state": 1
+  }
+}

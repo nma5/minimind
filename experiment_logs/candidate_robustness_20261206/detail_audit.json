@@ -1,0 +1,30 @@
+{
+  "validation200_spaced": {
+    "first_entity_error_types": {
+      "same_product_wrong_date": 2
+    },
+    "entity_correct_vs_success_disagreements": [],
+    "input_tokens_summed_across_turns": 669121
+  },
+  "validation200_compact": {
+    "first_entity_error_types": {
+      "same_product_wrong_date": 1
+    },
+    "entity_correct_vs_success_disagreements": [],
+    "input_tokens_summed_across_turns": 668995
+  },
+  "permutation120_spaced": {
+    "first_entity_error_types": {
+      "same_product_wrong_date": 1
+    },
+    "entity_correct_vs_success_disagreements": [],
+    "input_tokens_summed_across_turns": 391686
+  },
+  "permutation120_compact": {
+    "first_entity_error_types": {
+      "same_product_wrong_date": 1
+    },
+    "entity_correct_vs_success_disagreements": [],
+    "input_tokens_summed_across_turns": 391686
+  }
+}

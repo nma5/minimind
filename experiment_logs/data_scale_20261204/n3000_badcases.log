@@ -1,0 +1,23 @@
+{
+  "tasks": 200,
+  "successes": 115,
+  "termination_counts": {
+    "final_response": 198,
+    "max_calls": 2
+  },
+  "first_error_counts": {
+    "wrong_target": 24,
+    "state_mismatch": 24,
+    "final_result_mismatch": 37
+  },
+  "executed_calls": 451,
+  "total_new_tokens": 21375,
+  "median_task_seconds": 0.7989695994183421,
+  "sum_task_seconds": 166.5035540126264,
+  "output_diagnostics_not_success_metrics": {
+    "generation_rounds": 651,
+    "rounds_with_closed_tool_tags": 453,
+    "parseable_json_call_blocks": 453,
+    "schema_valid_call_blocks": 453
+  }
+}

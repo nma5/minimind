@@ -1,0 +1,2 @@
+GPU preflight failed: Failed to initialize NVML: Driver/library version mismatch
+NVML library version: 580.196

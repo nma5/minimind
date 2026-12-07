@@ -1,0 +1,1 @@
+NameError: name 'entity_choice' is not defined

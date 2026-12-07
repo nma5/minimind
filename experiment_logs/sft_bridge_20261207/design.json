@@ -1,0 +1,15 @@
+{
+  "base_sha256": "d2c34d05956a8f18be6841983bd421aee6e2989a77491cb6ea639434c94f2b8c",
+  "seed": 20261207,
+  "updates": 600,
+  "batch": 4,
+  "seq_length": 2048,
+  "lr": 1e-06,
+  "shared_replay": 1200,
+  "new_tasks": 1200,
+  "no_decoding_or_tool_gate_changes": true,
+  "control": "new same-scene tasks with original3candidate prompts",
+  "intervention": "same tasks with new expressions and 3/6/10 candidates",
+  "limitations": "sample/update budgets matched; input/supervised token distributions differ; combined intervention, single seed",
+  "readiness": "12 selected training tasks, G4, temperature0.7/top_p0.9, terminal behavioral reward; no RL updates"
+}

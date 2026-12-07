@@ -1,0 +1,77 @@
+{
+  "old": {
+    "large_data_improved": [
+      "validation_100070_already_cancelled",
+      "validation_100097_shipping_by_attributes",
+      "validation_100113_recover_query_timeout",
+      "validation_100157_shipping_by_attributes",
+      "validation_100172_already_cancelled",
+      "validation_100268_already_cancelled",
+      "validation_100279_reject_shipped",
+      "validation_100319_shipping_by_attributes",
+      "validation_100454_already_cancelled",
+      "validation_100464_cancel_by_attributes",
+      "validation_100662_cancel_by_attributes",
+      "validation_100772_already_cancelled",
+      "validation_100803_recover_query_timeout",
+      "validation_100922_already_cancelled"
+    ],
+    "large_data_regressed": [
+      "validation_100051_reject_shipped",
+      "validation_100068_cancel_by_attributes",
+      "validation_100158_cancel_by_attributes",
+      "validation_100218_cancel_by_attributes",
+      "validation_100273_reject_shipped",
+      "validation_100379_shipping_by_attributes",
+      "validation_100434_cancel_by_attributes",
+      "validation_100476_cancel_by_attributes",
+      "validation_100483_reject_shipped",
+      "validation_100578_cancel_by_attributes",
+      "validation_100621_reject_shipped",
+      "validation_100632_cancel_by_attributes",
+      "validation_100670_already_cancelled",
+      "validation_100695_recover_query_timeout",
+      "validation_100722_cancel_by_attributes",
+      "validation_100795_reject_shipped",
+      "validation_100904_already_cancelled",
+      "validation_100919_shipping_by_attributes",
+      "validation_100947_recover_query_timeout",
+      "validation_100967_shipping_by_attributes"
+    ]
+  },
+  "fresh": {
+    "large_data_improved": [
+      "scale_fresh_3000203_recover_query_timeout",
+      "scale_fresh_3000505_shipping_by_attributes",
+      "scale_fresh_3000577_shipping_by_attributes",
+      "scale_fresh_3000843_reject_shipped",
+      "scale_fresh_3000944_cancel_by_attributes",
+      "scale_fresh_3001197_reject_shipped",
+      "scale_fresh_3001251_reject_shipped"
+    ],
+    "large_data_regressed": [
+      "scale_fresh_3000080_cancel_by_attributes",
+      "scale_fresh_3000097_shipping_by_attributes",
+      "scale_fresh_3000242_cancel_by_attributes",
+      "scale_fresh_3000245_recover_query_timeout",
+      "scale_fresh_3000281_recover_query_timeout",
+      "scale_fresh_3000313_shipping_by_attributes",
+      "scale_fresh_3000344_cancel_by_attributes",
+      "scale_fresh_3000356_cancel_by_attributes",
+      "scale_fresh_3000374_cancel_by_attributes",
+      "scale_fresh_3000385_shipping_by_attributes",
+      "scale_fresh_3000443_recover_query_timeout",
+      "scale_fresh_3000517_shipping_by_attributes",
+      "scale_fresh_3000619_shipping_by_attributes",
+      "scale_fresh_3000698_cancel_by_attributes",
+      "scale_fresh_3000867_reject_shipped",
+      "scale_fresh_3001022_cancel_by_attributes",
+      "scale_fresh_3001091_recover_query_timeout",
+      "scale_fresh_3001115_recover_query_timeout",
+      "scale_fresh_3001353_reject_shipped",
+      "scale_fresh_3001612_already_cancelled",
+      "scale_fresh_3002259_reject_shipped",
+      "scale_fresh_3002294_cancel_by_attributes"
+    ]
+  }
+}

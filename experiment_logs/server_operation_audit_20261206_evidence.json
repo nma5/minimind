@@ -1,0 +1,30 @@
+{
+  "checked_at_utc": "2026-12-06T04:34:19.976836+00:00",
+  "apt_events": [
+    {
+      "source": "/var/log/apt/history.log",
+      "record": "Start-Date: 2026-12-05  06:57:55\nCommandline: /usr/bin/unattended-upgrade\nInstall: nvidia-firmware-580-580.196.07:amd64 (580.196.07-0ubuntu0.22.04.1, automatic)\nUpgrade: libnvidia-common-580:amd64 (580.178.04-0ubuntu0.22.04.1, 580.196.07-0ubuntu0.22.04.1), libnvidia-fbc1-580:amd64 (580.178.04-0ubuntu0.22.04.1, 580.196.07-0ubuntu0.22.04.1), libnvidia-gl-580:amd64 (580.178.04-0ubuntu0.22.04.1, 580.196.07-0ubuntu0.22.04.1), libnvidia-extra-580:amd64 (580.178.04-0ubuntu0.22.04.1, 580.196.07-0ubuntu0.22.04.1), nvidia-compute-utils-580:amd64 (580.178.04-0ubuntu0.22.04.1, 580.196.07-0ubuntu0.22.04.1), nvidia-dkms-580:amd64 (580.178.04-0ubuntu0.22.04.1, 580.196.07-0ubuntu0.22.04.1), nvidia-driver-580:amd64 (580.178.04-0ubuntu0.22.04.1, 580.196.07-0ubuntu0.22.04.1), libnvidia-encode-580:amd64 (580.178.04-0ubuntu0.22.04.1, 580.196.07-0ubuntu0.22.04.1), nvidia-utils-580:amd64 (580.178.04-0ubuntu0.22.04.1, 580.196.07-0ubuntu0.22.04.1), xserver-xorg-video-nvidia-580:amd64 (580.178.04-0ubuntu0.22.04.1, 580.196.07-0ubuntu0.22.04.1), libnvidia-decode-580:amd64 (580.178.04-0ubuntu0.22.04.1, 580.196.07-0ubuntu0.22.04.1), nvidia-kernel-common-580:amd64 (580.178.04-0ubuntu0.22.04.1, 580.196.07-0ubuntu0.22.04.1), libnvidia-cfg1-580:amd64 (580.178.04-0ubuntu0.22.04.1, 580.196.07-0ubuntu0.22.04.1), nvidia-kernel-source-580:amd64 (580.178.04-0ubuntu0.22.04.1, 580.196.07-0ubuntu0.22.04.1), libnvidia-compute-580:amd64 (580.178.04-0ubuntu0.22.04.1, 580.196.07-0ubuntu0.22.04.1)\nEnd-Date: 2026-12-05  06:59:51"
+    },
+    {
+      "source": "/var/log/apt/history.log",
+      "record": "Start-Date: 2026-12-05  07:01:02\nCommandline: /usr/bin/unattended-upgrade\nRemove: nvidia-firmware-580-580.178.04:amd64 (580.178.04-0ubuntu0.22.04.1)\nEnd-Date: 2026-12-05  07:01:02"
+    }
+  ],
+  "kernel_driver": {
+    "command": [
+      "cat",
+      "/proc/driver/nvidia/version"
+    ],
+    "returncode": 0,
+    "stdout": "NVRM version: NVIDIA UNIX x86_64 Kernel Module  580.178.04  Tue Jul  7 12:38:21 UTC 2026\nGCC version:  gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) \n",
+    "stderr": ""
+  },
+  "nvidia_smi": {
+    "command": [
+      "nvidia-smi"
+    ],
+    "returncode": 18,
+    "stdout": "Failed to initialize NVML: Driver/library version mismatch\nNVML library version: 580.196\n",
+    "stderr": ""
+  }
+}

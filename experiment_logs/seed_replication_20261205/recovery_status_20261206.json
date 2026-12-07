@@ -1,0 +1,16 @@
+{
+  "checked_at_utc": "2026-12-06T06:41:43.038617+00:00",
+  "status": "completed_after_driver_recovery",
+  "new_dependency_installs": false,
+  "system_configuration_changes": false,
+  "kernel_driver": {
+    "returncode": 0,
+    "stdout": "NVRM version: NVIDIA UNIX x86_64 Kernel Module  580.196.07  Wed Oct  7 19:57:28 UTC 2026\nGCC version:  gcc version 11.4.0 (Ubuntu 11.4.0-1ubuntu1~22.04.3) \n",
+    "stderr": ""
+  },
+  "nvidia_smi": {
+    "returncode": 0,
+    "stdout": "0, 580.196.07, 41 MiB, 0 %\n1, 580.196.07, 15061 MiB, 100 %\n2, 580.196.07, 8387 MiB, 93 %\n3, 580.196.07, 8387 MiB, 92 %\n4, 580.196.07, 2917 MiB, 86 %\n5, 580.196.07, 2917 MiB, 90 %\n6, 580.196.07, 18 MiB, 0 %\n7, 580.196.07, 18 MiB, 0 %\n",
+    "stderr": ""
+  }
+}

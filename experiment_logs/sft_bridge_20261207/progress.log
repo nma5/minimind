@@ -1,0 +1,54 @@
+2026-12-07T01:24:18.863412+00:00 DATA_FROZEN and QA passed
+2026-12-07T01:24:18.863595+00:00 START control_train
+2026-12-07T01:25:53.547898+00:00 DONE control_train
+2026-12-07T01:25:53.548047+00:00 START control_standard200
+2026-12-07T01:28:58.884295+00:00 DONE control_standard200
+2026-12-07T01:28:58.966464+00:00 START control_baseline3
+2026-12-07T01:29:33.942636+00:00 DONE control_baseline3
+2026-12-07T01:29:33.955532+00:00 START control_paraphrase3
+2026-12-07T01:30:08.312539+00:00 DONE control_paraphrase3
+2026-12-07T01:30:08.326726+00:00 START control_candidates6
+2026-12-07T01:30:42.186959+00:00 DONE control_candidates6
+2026-12-07T01:30:42.213638+00:00 START control_candidates10
+2026-12-07T01:31:17.298877+00:00 DONE control_candidates10
+2026-12-07T01:31:17.370094+00:00 START control_paraphrase10
+2026-12-07T01:31:51.354203+00:00 DONE control_paraphrase10
+2026-12-07T01:31:51.394307+00:00 START diverse_train
+2026-12-07T01:33:26.072321+00:00 DONE diverse_train
+2026-12-07T01:33:26.073878+00:00 START diverse_standard200
+2026-12-07T01:36:34.404117+00:00 DONE diverse_standard200
+2026-12-07T01:36:34.517293+00:00 START diverse_baseline3
+2026-12-07T01:37:09.686403+00:00 DONE diverse_baseline3
+2026-12-07T01:37:09.702505+00:00 START diverse_paraphrase3
+2026-12-07T01:37:46.022565+00:00 DONE diverse_paraphrase3
+2026-12-07T01:37:46.040980+00:00 START diverse_candidates6
+2026-12-07T01:38:22.542163+00:00 DONE diverse_candidates6
+2026-12-07T01:38:22.575634+00:00 START diverse_candidates10
+2026-12-07T01:38:59.483073+00:00 DONE diverse_candidates10
+2026-12-07T01:38:59.507981+00:00 START diverse_paraphrase10
+2026-12-07T01:39:38.240882+00:00 DONE diverse_paraphrase10
+2026-12-07T01:39:44.187668+00:00 base readiness 1/12 rewards=[0.0, 0.0, 0.0, 0.0]
+2026-12-07T01:39:48.610093+00:00 base readiness 2/12 rewards=[1.0, 1.0, 1.0, 1.0]
+2026-12-07T01:39:53.098446+00:00 base readiness 3/12 rewards=[0.0, 0.0, 0.0, 0.0]
+2026-12-07T01:39:57.423094+00:00 base readiness 4/12 rewards=[0.0, 0.0, 0.0, 0.0]
+2026-12-07T01:40:01.884165+00:00 base readiness 5/12 rewards=[0.0, 0.0, 0.0, 0.0]
+2026-12-07T01:40:06.175410+00:00 base readiness 6/12 rewards=[1.0, 1.0, 1.0, 1.0]
+2026-12-07T01:40:09.378490+00:00 base readiness 7/12 rewards=[1.0, 1.0, 1.0, 1.0]
+2026-12-07T01:40:14.444716+00:00 base readiness 8/12 rewards=[0.0, 0.0, 0.0, 0.0]
+2026-12-07T01:40:17.632301+00:00 base readiness 9/12 rewards=[0.0, 0.0, 0.0, 0.0]
+2026-12-07T01:40:22.027997+00:00 base readiness 10/12 rewards=[0.0, 0.0, 0.0, 0.0]
+2026-12-07T01:40:26.303337+00:00 base readiness 11/12 rewards=[0.0, 0.0, 0.0, 0.0]
+2026-12-07T01:40:29.492317+00:00 base readiness 12/12 rewards=[0.0, 0.0, 0.0, 0.0]
+2026-12-07T01:40:34.084320+00:00 diverse readiness 1/12 rewards=[1.0, 1.0, 1.0, 1.0]
+2026-12-07T01:40:38.377982+00:00 diverse readiness 2/12 rewards=[1.0, 1.0, 1.0, 1.0]
+2026-12-07T01:40:42.176359+00:00 diverse readiness 3/12 rewards=[0.0, 0.0, 0.0, 0.0]
+2026-12-07T01:40:47.318025+00:00 diverse readiness 4/12 rewards=[1.0, 1.0, 1.0, 1.0]
+2026-12-07T01:40:50.977191+00:00 diverse readiness 5/12 rewards=[1.0, 1.0, 1.0, 1.0]
+2026-12-07T01:40:55.007947+00:00 diverse readiness 6/12 rewards=[0.0, 1.0, 1.0, 1.0]
+2026-12-07T01:40:58.211806+00:00 diverse readiness 7/12 rewards=[1.0, 0.0, 0.0, 0.0]
+2026-12-07T01:41:02.421922+00:00 diverse readiness 8/12 rewards=[0.0, 0.0, 0.0, 0.0]
+2026-12-07T01:41:05.973624+00:00 diverse readiness 9/12 rewards=[1.0, 1.0, 1.0, 1.0]
+2026-12-07T01:41:09.628450+00:00 diverse readiness 10/12 rewards=[0.0, 0.0, 1.0, 0.0]
+2026-12-07T01:41:12.788687+00:00 diverse readiness 11/12 rewards=[1.0, 1.0, 1.0, 1.0]
+2026-12-07T01:41:16.505226+00:00 diverse readiness 12/12 rewards=[0.0, 1.0, 1.0, 1.0]
+2026-12-07T01:41:16.522558+00:00 COMPLETE

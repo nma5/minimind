@@ -1,0 +1,286 @@
+[
+  {
+    "label": "control",
+    "training": {
+      "base_weight_sha256": "d2c34d05956a8f18be6841983bd421aee6e2989a77491cb6ea639434c94f2b8c",
+      "training_data_sha256": "caa5f84f8d75a79c3f9dcdbfe65a80e4ed0c325f109123817a401350fd0f4ad9",
+      "steps": 600,
+      "log_interval": 100,
+      "checkpoint_steps": [],
+      "batch_size": 4,
+      "accumulation_steps": 1,
+      "effective_batch_size": 4,
+      "loss_normalization": "supervised shifted tokens across the whole accumulation group",
+      "sampler_seed": 20261207,
+      "processed_samples": 2400,
+      "unique_samples_seen": 2400,
+      "sample_indices_sha256": "4b2506b0867129fba7d17fb8c79376a6ec2f99c886b38d9549d57ffd43bc7862",
+      "processed_padded_tokens": 4915200,
+      "supervised_tokens": 318252,
+      "skipped_updates": 0,
+      "samples_per_second": 27.792019585589056,
+      "padded_tokens_per_second": 56918.05611128639,
+      "max_seq_len": 2048,
+      "sample_count": 2400,
+      "fixed_order": true,
+      "dtype": "fp16 autocast with GradScaler",
+      "learning_rate": 1e-06,
+      "remove_empty_think": false,
+      "loss_first": 1.105544015445048e-05,
+      "loss_last": 1.7784337842385867e-06,
+      "loss_mean": 2.1386227902174446e-05,
+      "seconds_total": 86.35572498101101,
+      "seconds_per_step_mean": 0.1436565464069281,
+      "seconds_per_step_median": 0.14284849898831453,
+      "peak_torch_allocated_bytes": 4967177728,
+      "peak_torch_allocated_mib": 4737.07,
+      "checkpoint_sha256": "06fcd9bc3dfe6435d98276556bd2c33403488bb0a8454b91d509e555c75a9ca0",
+      "strict_reload": true,
+      "tied_embeddings_after_reload": true
+    },
+    "evaluation": {
+      "standard200": {
+        "tasks": 200,
+        "successes": 199,
+        "behavioral_successes": 199.0,
+        "unrequested_cancel_trajectories": 0,
+        "parseable_eos_rounds": 664,
+        "generation_rounds": 664,
+        "first_errors": {
+          "final_result_mismatch": 1
+        },
+        "protocol_or_schema_failure_tasks": 0
+      },
+      "standard_old100": {
+        "tasks": 100,
+        "successes": 99,
+        "behavioral_successes": 99.0,
+        "unrequested_cancel_trajectories": 0,
+        "parseable_eos_rounds": 332,
+        "generation_rounds": 332,
+        "first_errors": {
+          "final_result_mismatch": 1
+        },
+        "protocol_or_schema_failure_tasks": 0
+      },
+      "standard_fresh100": {
+        "tasks": 100,
+        "successes": 100,
+        "behavioral_successes": 100.0,
+        "unrequested_cancel_trajectories": 0,
+        "parseable_eos_rounds": 332,
+        "generation_rounds": 332,
+        "first_errors": {},
+        "protocol_or_schema_failure_tasks": 0
+      },
+      "baseline3": {
+        "tasks": 30,
+        "successes": 30,
+        "behavioral_successes": 30.0,
+        "unrequested_cancel_trajectories": 0,
+        "parseable_eos_rounds": 100,
+        "generation_rounds": 100,
+        "first_errors": {},
+        "protocol_or_schema_failure_tasks": 0
+      },
+      "paraphrase3": {
+        "tasks": 30,
+        "successes": 26,
+        "behavioral_successes": 26.0,
+        "unrequested_cancel_trajectories": 3,
+        "parseable_eos_rounds": 106,
+        "generation_rounds": 106,
+        "first_errors": {
+          "state_mismatch": 2,
+          "final_result_mismatch": 1,
+          "wrong_target": 1
+        },
+        "protocol_or_schema_failure_tasks": 0
+      },
+      "candidates6": {
+        "tasks": 30,
+        "successes": 12,
+        "behavioral_successes": 12.0,
+        "unrequested_cancel_trajectories": 0,
+        "parseable_eos_rounds": 98,
+        "generation_rounds": 98,
+        "first_errors": {
+          "final_result_mismatch": 6,
+          "wrong_target": 6,
+          "state_mismatch": 6
+        },
+        "protocol_or_schema_failure_tasks": 0
+      },
+      "candidates10": {
+        "tasks": 30,
+        "successes": 9,
+        "behavioral_successes": 9.0,
+        "unrequested_cancel_trajectories": 0,
+        "parseable_eos_rounds": 100,
+        "generation_rounds": 102,
+        "first_errors": {
+          "final_result_mismatch": 7,
+          "state_mismatch": 1,
+          "wrong_target": 11,
+          "invalid_tool_tags_or_mixed_output": 2
+        },
+        "protocol_or_schema_failure_tasks": 2
+      },
+      "paraphrase10": {
+        "tasks": 30,
+        "successes": 4,
+        "behavioral_successes": 4.0,
+        "unrequested_cancel_trajectories": 1,
+        "parseable_eos_rounds": 101,
+        "generation_rounds": 103,
+        "first_errors": {
+          "final_result_mismatch": 11,
+          "state_mismatch": 3,
+          "wrong_target": 10,
+          "invalid_tool_tags_or_mixed_output": 2
+        },
+        "protocol_or_schema_failure_tasks": 2
+      }
+    }
+  },
+  {
+    "label": "diverse",
+    "training": {
+      "base_weight_sha256": "d2c34d05956a8f18be6841983bd421aee6e2989a77491cb6ea639434c94f2b8c",
+      "training_data_sha256": "92c22423d92f8f654d5eb99508cfddfef32f8ec52f46c688ffa3892c43e78485",
+      "steps": 600,
+      "log_interval": 100,
+      "checkpoint_steps": [],
+      "batch_size": 4,
+      "accumulation_steps": 1,
+      "effective_batch_size": 4,
+      "loss_normalization": "supervised shifted tokens across the whole accumulation group",
+      "sampler_seed": 20261207,
+      "processed_samples": 2400,
+      "unique_samples_seen": 2400,
+      "sample_indices_sha256": "4b2506b0867129fba7d17fb8c79376a6ec2f99c886b38d9549d57ffd43bc7862",
+      "processed_padded_tokens": 4915200,
+      "supervised_tokens": 318252,
+      "skipped_updates": 0,
+      "samples_per_second": 27.673802145349363,
+      "padded_tokens_per_second": 56675.946793675495,
+      "max_seq_len": 2048,
+      "sample_count": 2400,
+      "fixed_order": true,
+      "dtype": "fp16 autocast with GradScaler",
+      "learning_rate": 1e-06,
+      "remove_empty_think": false,
+      "loss_first": 0.03264608979225159,
+      "loss_last": 0.00041490994044579566,
+      "loss_mean": 0.005881003454578604,
+      "seconds_total": 86.72462090299814,
+      "seconds_per_step_mean": 0.14427700764642698,
+      "seconds_per_step_median": 0.1436721200007014,
+      "peak_torch_allocated_bytes": 4967177728,
+      "peak_torch_allocated_mib": 4737.07,
+      "checkpoint_sha256": "03eae2427b409b3442adb6bdb3f3e2c246441206b539e1e4f8a0864d643b5cec",
+      "strict_reload": true,
+      "tied_embeddings_after_reload": true
+    },
+    "evaluation": {
+      "standard200": {
+        "tasks": 200,
+        "successes": 199,
+        "behavioral_successes": 199.0,
+        "unrequested_cancel_trajectories": 0,
+        "parseable_eos_rounds": 664,
+        "generation_rounds": 664,
+        "first_errors": {
+          "final_result_mismatch": 1
+        },
+        "protocol_or_schema_failure_tasks": 0
+      },
+      "standard_old100": {
+        "tasks": 100,
+        "successes": 99,
+        "behavioral_successes": 99.0,
+        "unrequested_cancel_trajectories": 0,
+        "parseable_eos_rounds": 332,
+        "generation_rounds": 332,
+        "first_errors": {
+          "final_result_mismatch": 1
+        },
+        "protocol_or_schema_failure_tasks": 0
+      },
+      "standard_fresh100": {
+        "tasks": 100,
+        "successes": 100,
+        "behavioral_successes": 100.0,
+        "unrequested_cancel_trajectories": 0,
+        "parseable_eos_rounds": 332,
+        "generation_rounds": 332,
+        "first_errors": {},
+        "protocol_or_schema_failure_tasks": 0
+      },
+      "baseline3": {
+        "tasks": 30,
+        "successes": 30,
+        "behavioral_successes": 30.0,
+        "unrequested_cancel_trajectories": 0,
+        "parseable_eos_rounds": 100,
+        "generation_rounds": 100,
+        "first_errors": {},
+        "protocol_or_schema_failure_tasks": 0
+      },
+      "paraphrase3": {
+        "tasks": 30,
+        "successes": 28,
+        "behavioral_successes": 28.0,
+        "unrequested_cancel_trajectories": 0,
+        "parseable_eos_rounds": 102,
+        "generation_rounds": 102,
+        "first_errors": {
+          "final_result_mismatch": 1,
+          "wrong_target": 1
+        },
+        "protocol_or_schema_failure_tasks": 0
+      },
+      "candidates6": {
+        "tasks": 30,
+        "successes": 23,
+        "behavioral_successes": 23.0,
+        "unrequested_cancel_trajectories": 0,
+        "parseable_eos_rounds": 101,
+        "generation_rounds": 101,
+        "first_errors": {
+          "final_result_mismatch": 4,
+          "wrong_target": 3
+        },
+        "protocol_or_schema_failure_tasks": 0
+      },
+      "candidates10": {
+        "tasks": 30,
+        "successes": 15,
+        "behavioral_successes": 15.0,
+        "unrequested_cancel_trajectories": 0,
+        "parseable_eos_rounds": 102,
+        "generation_rounds": 102,
+        "first_errors": {
+          "final_result_mismatch": 7,
+          "wrong_target": 6,
+          "state_mismatch": 2
+        },
+        "protocol_or_schema_failure_tasks": 0
+      },
+      "paraphrase10": {
+        "tasks": 30,
+        "successes": 11,
+        "behavioral_successes": 11.0,
+        "unrequested_cancel_trajectories": 1,
+        "parseable_eos_rounds": 103,
+        "generation_rounds": 103,
+        "first_errors": {
+          "final_result_mismatch": 7,
+          "wrong_target": 9,
+          "state_mismatch": 3
+        },
+        "protocol_or_schema_failure_tasks": 0
+      }
+    }
+  }
+]

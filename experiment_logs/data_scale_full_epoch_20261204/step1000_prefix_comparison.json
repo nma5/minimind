@@ -1,0 +1,12 @@
+{
+  "1000": {
+    "exact_equal_tensors": 27,
+    "total_tensors": 91,
+    "max_abs_difference": 0.00048828125
+  },
+  "10000": {
+    "exact_equal_tensors": 27,
+    "total_tensors": 91,
+    "max_abs_difference": 0.00048828125
+  }
+}

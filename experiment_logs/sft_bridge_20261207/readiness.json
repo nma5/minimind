@@ -1,0 +1,286 @@
+{
+  "base": {
+    "groups": [
+      {
+        "task_id": "bridge_6000007_shipping_by_attributes_c6_diverse",
+        "rewards": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000008_cancel_by_attributes_c6_diverse",
+        "rewards": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000010_already_cancelled_c6_diverse",
+        "rewards": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000011_recover_query_timeout_c6_diverse",
+        "rewards": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000012_detail_by_id_c6_diverse",
+        "rewards": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000014_cancel_by_attributes_c10_diverse",
+        "rewards": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000016_already_cancelled_c10_diverse",
+        "rewards": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000017_recover_query_timeout_c10_diverse",
+        "rewards": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000018_detail_by_id_c10_diverse",
+        "rewards": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000019_shipping_by_attributes_c10_diverse",
+        "rewards": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000021_reject_shipped_c6_diverse",
+        "rewards": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000027_reject_shipped_c10_diverse",
+        "rewards": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero_variance": false
+      }
+    ],
+    "mixed_groups": 0,
+    "all_zero_groups": 9,
+    "all_one_groups": 3,
+    "trajectory_stats": {
+      "tasks": 48,
+      "successes": 12,
+      "behavioral_successes": 12.0,
+      "unrequested_cancel_trajectories": 10,
+      "parseable_eos_rounds": 182,
+      "generation_rounds": 183,
+      "first_errors": {
+        "final_result_mismatch": 10,
+        "unknown_order": 2,
+        "wrong_target": 17,
+        "state_mismatch": 7
+      },
+      "protocol_or_schema_failure_tasks": 1
+    }
+  },
+  "diverse": {
+    "groups": [
+      {
+        "task_id": "bridge_6000007_shipping_by_attributes_c6_diverse",
+        "rewards": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000008_cancel_by_attributes_c6_diverse",
+        "rewards": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000010_already_cancelled_c6_diverse",
+        "rewards": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000011_recover_query_timeout_c6_diverse",
+        "rewards": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000012_detail_by_id_c6_diverse",
+        "rewards": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000014_cancel_by_attributes_c10_diverse",
+        "rewards": [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "nonzero_variance": true
+      },
+      {
+        "task_id": "bridge_6000016_already_cancelled_c10_diverse",
+        "rewards": [
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero_variance": true
+      },
+      {
+        "task_id": "bridge_6000017_recover_query_timeout_c10_diverse",
+        "rewards": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000018_detail_by_id_c10_diverse",
+        "rewards": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000019_shipping_by_attributes_c10_diverse",
+        "rewards": [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "nonzero_variance": true
+      },
+      {
+        "task_id": "bridge_6000021_reject_shipped_c6_diverse",
+        "rewards": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "nonzero_variance": false
+      },
+      {
+        "task_id": "bridge_6000027_reject_shipped_c10_diverse",
+        "rewards": [
+          0.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "nonzero_variance": true
+      }
+    ],
+    "mixed_groups": 4,
+    "all_zero_groups": 2,
+    "all_one_groups": 6,
+    "trajectory_stats": {
+      "tasks": 48,
+      "successes": 32,
+      "behavioral_successes": 32.0,
+      "unrequested_cancel_trajectories": 0,
+      "parseable_eos_rounds": 160,
+      "generation_rounds": 160,
+      "first_errors": {
+        "final_result_mismatch": 8,
+        "unknown_order": 2,
+        "wrong_target": 2,
+        "state_mismatch": 4
+      },
+      "protocol_or_schema_failure_tasks": 0
+    }
+  }
+}

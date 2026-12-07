@@ -10,6 +10,7 @@ import hashlib
 import json
 from pathlib import Path
 import random
+import re
 
 from .environment import ENV_VERSION, OrderEnvironment
 from .protocol import PROTOCOL, parse_response
@@ -54,8 +55,10 @@ def candidates(seed):
                 rng.sample([(m, d) for m in range(1, 13) for d in range(1, 29)], 3))}
             for order in task.initial_state.values():
                 order["created_at"] = date_map[order["created_at"]]
-            for old, new in date_map.items():
-                task.prompt = task.prompt.replace(old, new)
+            # Replace against the original prompt once: a new date may equal
+            # another old date and must not be substituted a second time.
+            task.prompt = re.sub(r"2026-\d{2}-\d{2}",
+                                 lambda match: date_map.get(match.group(0), match.group(0)), task.prompt)
             yield task
         index += 1
 

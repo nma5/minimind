@@ -1,0 +1,302 @@
+{
+  "baseline3": {
+    "tasks": 30,
+    "successes": 30,
+    "correct_first_entity": 30,
+    "termination_counts": {
+      "final_response": 30
+    },
+    "first_errors": {},
+    "executed_calls": 70,
+    "total_new_tokens": 3267,
+    "by_family": {
+      "already_cancelled": {
+        "tasks": 5,
+        "successes": 5
+      },
+      "cancel_by_attributes": {
+        "tasks": 5,
+        "successes": 5
+      },
+      "detail_by_id": {
+        "tasks": 5,
+        "successes": 5
+      },
+      "recover_query_timeout": {
+        "tasks": 5,
+        "successes": 5
+      },
+      "reject_shipped": {
+        "tasks": 5,
+        "successes": 5
+      },
+      "shipping_by_attributes": {
+        "tasks": 5,
+        "successes": 5
+      }
+    },
+    "maximum_input_tokens": 1302,
+    "first_call_correct_among_attribute_tasks": 25
+  },
+  "paraphrase3": {
+    "tasks": 30,
+    "successes": 24,
+    "correct_first_entity": 26,
+    "termination_counts": {
+      "final_response": 30
+    },
+    "first_errors": {
+      "state_mismatch": 3,
+      "final_result_mismatch": 2,
+      "wrong_target": 1
+    },
+    "executed_calls": 76,
+    "total_new_tokens": 3259,
+    "by_family": {
+      "already_cancelled": {
+        "tasks": 5,
+        "successes": 5
+      },
+      "cancel_by_attributes": {
+        "tasks": 5,
+        "successes": 4
+      },
+      "detail_by_id": {
+        "tasks": 5,
+        "successes": 1
+      },
+      "recover_query_timeout": {
+        "tasks": 5,
+        "successes": 5
+      },
+      "reject_shipped": {
+        "tasks": 5,
+        "successes": 5
+      },
+      "shipping_by_attributes": {
+        "tasks": 5,
+        "successes": 4
+      }
+    },
+    "maximum_input_tokens": 1302,
+    "first_call_correct_among_attribute_tasks": 24,
+    "improved_over_paired_base": [],
+    "regressed_vs_paired_base": [
+      "generalization_5000012_detail_by_id_paraphrase",
+      "generalization_5000060_detail_by_id_paraphrase",
+      "generalization_5000061_shipping_by_attributes_paraphrase",
+      "generalization_5000074_cancel_by_attributes_paraphrase",
+      "generalization_5000306_detail_by_id_paraphrase",
+      "generalization_5000324_detail_by_id_paraphrase"
+    ]
+  },
+  "candidates6": {
+    "tasks": 30,
+    "successes": 14,
+    "correct_first_entity": 14,
+    "termination_counts": {
+      "final_response": 30
+    },
+    "first_errors": {
+      "final_result_mismatch": 5,
+      "wrong_target": 8,
+      "state_mismatch": 3
+    },
+    "executed_calls": 72,
+    "total_new_tokens": 3336,
+    "by_family": {
+      "already_cancelled": {
+        "tasks": 5,
+        "successes": 1
+      },
+      "cancel_by_attributes": {
+        "tasks": 5,
+        "successes": 2
+      },
+      "detail_by_id": {
+        "tasks": 5,
+        "successes": 5
+      },
+      "recover_query_timeout": {
+        "tasks": 5,
+        "successes": 2
+      },
+      "reject_shipped": {
+        "tasks": 5,
+        "successes": 3
+      },
+      "shipping_by_attributes": {
+        "tasks": 5,
+        "successes": 1
+      }
+    },
+    "maximum_input_tokens": 1424,
+    "first_call_correct_among_attribute_tasks": 9,
+    "improved_over_paired_base": [],
+    "regressed_vs_paired_base": [
+      "generalization_5000007_shipping_by_attributes_c6",
+      "generalization_5000032_cancel_by_attributes_c6",
+      "generalization_5000061_shipping_by_attributes_c6",
+      "generalization_5000074_cancel_by_attributes_c6",
+      "generalization_5000100_already_cancelled_c6",
+      "generalization_5000103_shipping_by_attributes_c6",
+      "generalization_5000109_shipping_by_attributes_c6",
+      "generalization_5000508_already_cancelled_c6",
+      "generalization_5000863_recover_query_timeout_c6",
+      "generalization_5001792_already_cancelled_c6",
+      "generalization_5002330_cancel_by_attributes_c6",
+      "generalization_5003010_already_cancelled_c6",
+      "generalization_5003459_reject_shipped_c6",
+      "generalization_5003719_recover_query_timeout_c6",
+      "generalization_5004691_recover_query_timeout_c6",
+      "generalization_5006417_reject_shipped_c6"
+    ]
+  },
+  "candidates10": {
+    "tasks": 30,
+    "successes": 8,
+    "correct_first_entity": 8,
+    "termination_counts": {
+      "final_response": 28,
+      "protocol_error": 2
+    },
+    "first_errors": {
+      "unknown_order": 2,
+      "state_mismatch": 2,
+      "final_result_mismatch": 6,
+      "wrong_target": 11,
+      "invalid_final_json": 1
+    },
+    "executed_calls": 73,
+    "total_new_tokens": 3345,
+    "by_family": {
+      "already_cancelled": {
+        "tasks": 5,
+        "successes": 1
+      },
+      "cancel_by_attributes": {
+        "tasks": 5,
+        "successes": 0
+      },
+      "detail_by_id": {
+        "tasks": 5,
+        "successes": 5
+      },
+      "recover_query_timeout": {
+        "tasks": 5,
+        "successes": 0
+      },
+      "reject_shipped": {
+        "tasks": 5,
+        "successes": 2
+      },
+      "shipping_by_attributes": {
+        "tasks": 5,
+        "successes": 0
+      }
+    },
+    "maximum_input_tokens": 1590,
+    "first_call_correct_among_attribute_tasks": 3,
+    "improved_over_paired_base": [],
+    "regressed_vs_paired_base": [
+      "generalization_5000007_shipping_by_attributes_c10",
+      "generalization_5000032_cancel_by_attributes_c10",
+      "generalization_5000061_shipping_by_attributes_c10",
+      "generalization_5000074_cancel_by_attributes_c10",
+      "generalization_5000100_already_cancelled_c10",
+      "generalization_5000103_shipping_by_attributes_c10",
+      "generalization_5000109_shipping_by_attributes_c10",
+      "generalization_5000127_shipping_by_attributes_c10",
+      "generalization_5000243_reject_shipped_c10",
+      "generalization_5000508_already_cancelled_c10",
+      "generalization_5000863_recover_query_timeout_c10",
+      "generalization_5001562_cancel_by_attributes_c10",
+      "generalization_5001792_already_cancelled_c10",
+      "generalization_5002228_cancel_by_attributes_c10",
+      "generalization_5002330_cancel_by_attributes_c10",
+      "generalization_5002603_recover_query_timeout_c10",
+      "generalization_5003010_already_cancelled_c10",
+      "generalization_5003431_recover_query_timeout_c10",
+      "generalization_5003459_reject_shipped_c10",
+      "generalization_5003719_recover_query_timeout_c10",
+      "generalization_5004691_recover_query_timeout_c10",
+      "generalization_5006417_reject_shipped_c10"
+    ]
+  },
+  "paraphrase10": {
+    "tasks": 30,
+    "successes": 4,
+    "correct_first_entity": 4,
+    "termination_counts": {
+      "protocol_error": 3,
+      "final_response": 26,
+      "max_calls": 1
+    },
+    "first_errors": {
+      "unknown_order": 3,
+      "final_result_mismatch": 8,
+      "state_mismatch": 2,
+      "wrong_target": 12,
+      "invalid_tool_tags_or_mixed_output": 1
+    },
+    "executed_calls": 82,
+    "total_new_tokens": 3444,
+    "by_family": {
+      "already_cancelled": {
+        "tasks": 5,
+        "successes": 2
+      },
+      "cancel_by_attributes": {
+        "tasks": 5,
+        "successes": 0
+      },
+      "detail_by_id": {
+        "tasks": 5,
+        "successes": 1
+      },
+      "recover_query_timeout": {
+        "tasks": 5,
+        "successes": 0
+      },
+      "reject_shipped": {
+        "tasks": 5,
+        "successes": 1
+      },
+      "shipping_by_attributes": {
+        "tasks": 5,
+        "successes": 0
+      }
+    },
+    "maximum_input_tokens": 1592,
+    "first_call_correct_among_attribute_tasks": 3,
+    "improved_over_paired_base": [],
+    "regressed_vs_paired_base": [
+      "generalization_5000007_shipping_by_attributes_c10_paraphrase",
+      "generalization_5000012_detail_by_id_c10_paraphrase",
+      "generalization_5000032_cancel_by_attributes_c10_paraphrase",
+      "generalization_5000060_detail_by_id_c10_paraphrase",
+      "generalization_5000061_shipping_by_attributes_c10_paraphrase",
+      "generalization_5000074_cancel_by_attributes_c10_paraphrase",
+      "generalization_5000100_already_cancelled_c10_paraphrase",
+      "generalization_5000103_shipping_by_attributes_c10_paraphrase",
+      "generalization_5000109_shipping_by_attributes_c10_paraphrase",
+      "generalization_5000127_shipping_by_attributes_c10_paraphrase",
+      "generalization_5000243_reject_shipped_c10_paraphrase",
+      "generalization_5000306_detail_by_id_c10_paraphrase",
+      "generalization_5000324_detail_by_id_c10_paraphrase",
+      "generalization_5000508_already_cancelled_c10_paraphrase",
+      "generalization_5000863_recover_query_timeout_c10_paraphrase",
+      "generalization_5001562_cancel_by_attributes_c10_paraphrase",
+      "generalization_5001792_already_cancelled_c10_paraphrase",
+      "generalization_5002115_reject_shipped_c10_paraphrase",
+      "generalization_5002228_cancel_by_attributes_c10_paraphrase",
+      "generalization_5002330_cancel_by_attributes_c10_paraphrase",
+      "generalization_5002603_recover_query_timeout_c10_paraphrase",
+      "generalization_5003431_recover_query_timeout_c10_paraphrase",
+      "generalization_5003459_reject_shipped_c10_paraphrase",
+      "generalization_5003719_recover_query_timeout_c10_paraphrase",
+      "generalization_5004691_recover_query_timeout_c10_paraphrase",
+      "generalization_5006417_reject_shipped_c10_paraphrase"
+    ]
+  }
+}

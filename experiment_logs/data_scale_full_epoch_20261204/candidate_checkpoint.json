@@ -1,0 +1,11 @@
+{
+  "status": "development_selected_candidate_not_independent_test_confirmed",
+  "data_pool": 1000,
+  "weight": "/mnt/data0/lh/projects/minimind/agent_order/artifacts/data_scale_full_epoch_20261204/n1000/training/order_sft_pilot_768.pth",
+  "sha256": "b36922326c3c432b7a4ae664cef1d1a8246255d052922f96774769a616a71468",
+  "old_validation_successes": 83,
+  "fresh_validation_successes": 88,
+  "selection_rule": "highest combined old+fresh score; ties by fresh score then smaller data pool",
+  "final_test_used": false,
+  "single_training_seed": true
+}

@@ -1,0 +1,17 @@
+{
+  "1000": {
+    "correct_first_entity": 59,
+    "same_product_wrong_date": 36,
+    "unknown_id": 3,
+    "different_product": 2
+  },
+  "3000": {
+    "correct_first_entity": 57,
+    "same_product_wrong_date": 43
+  },
+  "10000": {
+    "correct_first_entity": 51,
+    "same_product_wrong_date": 47,
+    "different_product": 2
+  }
+}

@@ -1,0 +1,43 @@
+{"step": 100, "loss": 0.0011588050983846188, "grad_norm": 0.6873094439506531, "seconds": 0.14289222199295182}
+{"step": 200, "loss": 0.001969374483451247, "grad_norm": 0.8095657229423523, "seconds": 0.14386824300163426}
+{"step": 300, "loss": 0.005188289098441601, "grad_norm": 1.9102058410644531, "seconds": 0.14307913299126085}
+{"step": 400, "loss": 0.0032428493723273277, "grad_norm": 0.8022262454032898, "seconds": 0.14416507200803608}
+{"step": 500, "loss": 1.6612331819487736e-05, "grad_norm": 0.0026628789491951466, "seconds": 0.14603201400313992}
+{"step": 600, "loss": 0.00041490994044579566, "grad_norm": 0.11867763102054596, "seconds": 0.144289582996862}
+{
+  "base_weight_sha256": "d2c34d05956a8f18be6841983bd421aee6e2989a77491cb6ea639434c94f2b8c",
+  "training_data_sha256": "92c22423d92f8f654d5eb99508cfddfef32f8ec52f46c688ffa3892c43e78485",
+  "steps": 600,
+  "log_interval": 100,
+  "checkpoint_steps": [],
+  "batch_size": 4,
+  "accumulation_steps": 1,
+  "effective_batch_size": 4,
+  "loss_normalization": "supervised shifted tokens across the whole accumulation group",
+  "sampler_seed": 20261207,
+  "processed_samples": 2400,
+  "unique_samples_seen": 2400,
+  "sample_indices_sha256": "4b2506b0867129fba7d17fb8c79376a6ec2f99c886b38d9549d57ffd43bc7862",
+  "processed_padded_tokens": 4915200,
+  "supervised_tokens": 318252,
+  "skipped_updates": 0,
+  "samples_per_second": 27.673802145349363,
+  "padded_tokens_per_second": 56675.946793675495,
+  "max_seq_len": 2048,
+  "sample_count": 2400,
+  "fixed_order": true,
+  "dtype": "fp16 autocast with GradScaler",
+  "learning_rate": 1e-06,
+  "remove_empty_think": false,
+  "loss_first": 0.03264608979225159,
+  "loss_last": 0.00041490994044579566,
+  "loss_mean": 0.005881003454578604,
+  "seconds_total": 86.72462090299814,
+  "seconds_per_step_mean": 0.14427700764642698,
+  "seconds_per_step_median": 0.1436721200007014,
+  "peak_torch_allocated_bytes": 4967177728,
+  "peak_torch_allocated_mib": 4737.07,
+  "checkpoint_sha256": "03eae2427b409b3442adb6bdb3f3e2c246441206b539e1e4f8a0864d643b5cec",
+  "strict_reload": true,
+  "tied_embeddings_after_reload": true
+}

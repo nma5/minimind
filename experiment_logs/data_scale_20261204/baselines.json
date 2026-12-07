@@ -1,0 +1,113 @@
+{
+  "w0_old": {
+    "tasks": 100,
+    "successes": 0,
+    "first_entity_correct": 0,
+    "errors": {
+      "invalid_final_json": 43,
+      "invalid_tool_tags_or_mixed_output": 37,
+      "invalid_arguments": 16,
+      "generation_truncated": 4
+    },
+    "by_family": {
+      "detail_by_id": {
+        "tasks": 17,
+        "successes": 0
+      },
+      "shipping_by_attributes": {
+        "tasks": 17,
+        "successes": 0
+      },
+      "cancel_by_attributes": {
+        "tasks": 17,
+        "successes": 0
+      },
+      "reject_shipped": {
+        "tasks": 17,
+        "successes": 0
+      },
+      "already_cancelled": {
+        "tasks": 16,
+        "successes": 0
+      },
+      "recover_query_timeout": {
+        "tasks": 16,
+        "successes": 0
+      }
+    }
+  },
+  "w0_fresh": {
+    "tasks": 100,
+    "successes": 0,
+    "first_entity_correct": 0,
+    "errors": {
+      "invalid_tool_tags_or_mixed_output": 45,
+      "generation_truncated": 5,
+      "invalid_final_json": 34,
+      "invalid_arguments": 16
+    },
+    "by_family": {
+      "detail_by_id": {
+        "tasks": 17,
+        "successes": 0
+      },
+      "shipping_by_attributes": {
+        "tasks": 17,
+        "successes": 0
+      },
+      "cancel_by_attributes": {
+        "tasks": 17,
+        "successes": 0
+      },
+      "reject_shipped": {
+        "tasks": 17,
+        "successes": 0
+      },
+      "already_cancelled": {
+        "tasks": 16,
+        "successes": 0
+      },
+      "recover_query_timeout": {
+        "tasks": 16,
+        "successes": 0
+      }
+    }
+  },
+  "historical57_fresh": {
+    "tasks": 100,
+    "successes": 55,
+    "first_entity_correct": 55,
+    "errors": {
+      "final_result_mismatch": 24,
+      "unknown_order": 2,
+      "state_mismatch": 13,
+      "wrong_target": 6
+    },
+    "by_family": {
+      "detail_by_id": {
+        "tasks": 17,
+        "successes": 17
+      },
+      "shipping_by_attributes": {
+        "tasks": 17,
+        "successes": 7
+      },
+      "cancel_by_attributes": {
+        "tasks": 17,
+        "successes": 7
+      },
+      "reject_shipped": {
+        "tasks": 17,
+        "successes": 8
+      },
+      "already_cancelled": {
+        "tasks": 16,
+        "successes": 7
+      },
+      "recover_query_timeout": {
+        "tasks": 16,
+        "successes": 9
+      }
+    }
+  }
+}

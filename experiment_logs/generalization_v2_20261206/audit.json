@@ -1,0 +1,53 @@
+{
+  "baseline3": {
+    "entity_errors": {},
+    "correct_first_entity_but_task_failed": 0,
+    "termination": {
+      "final_response": 30
+    }
+  },
+  "paraphrase3": {
+    "entity_errors": {
+      "same_product_wrong_date": 4
+    },
+    "correct_first_entity_but_task_failed": 2,
+    "termination": {
+      "final_response": 30
+    }
+  },
+  "candidates6": {
+    "entity_errors": {
+      "same_product_wrong_date": 15,
+      "different_product": 1
+    },
+    "correct_first_entity_but_task_failed": 0,
+    "termination": {
+      "final_response": 30
+    }
+  },
+  "candidates10": {
+    "entity_errors": {
+      "unknown_id": 2,
+      "same_product_wrong_date": 14,
+      "different_product": 6
+    },
+    "correct_first_entity_but_task_failed": 0,
+    "termination": {
+      "final_response": 28,
+      "protocol_error": 2
+    }
+  },
+  "paraphrase10": {
+    "entity_errors": {
+      "unknown_id": 3,
+      "same_product_wrong_date": 17,
+      "different_product": 6
+    },
+    "correct_first_entity_but_task_failed": 0,
+    "termination": {
+      "protocol_error": 3,
+      "final_response": 26,
+      "max_calls": 1
+    }
+  }
+}

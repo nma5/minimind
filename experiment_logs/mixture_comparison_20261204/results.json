@@ -1,0 +1,243 @@
+[
+  {
+    "targeted_percent": 0,
+    "train": {
+      "base_weight_sha256": "6e09b97ae6bfb3e36a550d4c0e62b44d19d1f56ef7874fd7799adebef92eee88",
+      "training_data_sha256": "a0fa4c8f27b56476fc7629763dfd4a16238483e0671f194565ffce74abacac15",
+      "steps": 300,
+      "log_interval": 50,
+      "batch_size": 4,
+      "accumulation_steps": 1,
+      "effective_batch_size": 4,
+      "loss_normalization": "supervised shifted tokens across the whole accumulation group",
+      "sampler_seed": 20261204,
+      "processed_samples": 1200,
+      "processed_padded_tokens": 1843200,
+      "supervised_tokens": 158318,
+      "skipped_updates": 0,
+      "samples_per_second": 36.5966522937552,
+      "padded_tokens_per_second": 56212.457923207985,
+      "max_seq_len": 1536,
+      "sample_count": 1200,
+      "fixed_order": true,
+      "dtype": "fp16 autocast with GradScaler",
+      "learning_rate": 1e-06,
+      "remove_empty_think": false,
+      "loss_first": 0.008411582559347153,
+      "loss_last": 0.013642195612192154,
+      "loss_mean": 0.006593582315338911,
+      "seconds_total": 32.78988445084542,
+      "seconds_per_step_mean": 0.10907915081207951,
+      "seconds_per_step_median": 0.1073831869289279,
+      "peak_torch_allocated_bytes": 3974344192,
+      "peak_torch_allocated_mib": 3790.23,
+      "checkpoint_sha256": "59dd3b5a88c203946ad260b61029f354cc3a834d583989dc262d0ba7e38c13a7",
+      "strict_reload": true,
+      "tied_embeddings_after_reload": true
+    },
+    "evaluation": {
+      "source": "real_model_development_baseline",
+      "tasks": 100,
+      "successes": 52,
+      "success_rate": 0.52,
+      "termination_counts": {
+        "final_response": 100
+      },
+      "first_error_counts": {
+        "wrong_target": 18,
+        "state_mismatch": 15,
+        "final_result_mismatch": 15
+      },
+      "by_family": {
+        "already_cancelled": {
+          "tasks": 16,
+          "successes": 5
+        },
+        "cancel_by_attributes": {
+          "tasks": 17,
+          "successes": 6
+        },
+        "detail_by_id": {
+          "tasks": 17,
+          "successes": 17
+        },
+        "recover_query_timeout": {
+          "tasks": 16,
+          "successes": 8
+        },
+        "reject_shipped": {
+          "tasks": 17,
+          "successes": 9
+        },
+        "shipping_by_attributes": {
+          "tasks": 17,
+          "successes": 7
+        }
+      },
+      "peak_cuda_allocated_bytes": 191364608
+    },
+    "path": "agent_order/artifacts/mixture_t0_20261204"
+  },
+  {
+    "targeted_percent": 25,
+    "train": {
+      "base_weight_sha256": "6e09b97ae6bfb3e36a550d4c0e62b44d19d1f56ef7874fd7799adebef92eee88",
+      "training_data_sha256": "14f833a4e805315a06760dfdd75e6b77f2529889e8b7dcc912d3d980bbc9fffe",
+      "steps": 300,
+      "log_interval": 50,
+      "batch_size": 4,
+      "accumulation_steps": 1,
+      "effective_batch_size": 4,
+      "loss_normalization": "supervised shifted tokens across the whole accumulation group",
+      "sampler_seed": 20261204,
+      "processed_samples": 1200,
+      "processed_padded_tokens": 1843200,
+      "supervised_tokens": 160352,
+      "skipped_updates": 0,
+      "samples_per_second": 36.61641766502434,
+      "padded_tokens_per_second": 56242.81753347739,
+      "max_seq_len": 1536,
+      "sample_count": 1200,
+      "fixed_order": true,
+      "dtype": "fp16 autocast with GradScaler",
+      "learning_rate": 1e-06,
+      "remove_empty_think": false,
+      "loss_first": 0.008323678746819496,
+      "loss_last": 0.0088758310303092,
+      "loss_mean": 0.0077128338625091905,
+      "seconds_total": 32.77218462433666,
+      "seconds_per_step_mean": 0.10902792031876743,
+      "seconds_per_step_median": 0.10762147884815931,
+      "peak_torch_allocated_bytes": 3974344192,
+      "peak_torch_allocated_mib": 3790.23,
+      "checkpoint_sha256": "2587a14b12b0e20b8974d898bb50a646930bb0bae81cfb7e671f1e57571f2e5e",
+      "strict_reload": true,
+      "tied_embeddings_after_reload": true
+    },
+    "evaluation": {
+      "source": "real_model_development_baseline",
+      "tasks": 100,
+      "successes": 54,
+      "success_rate": 0.54,
+      "termination_counts": {
+        "final_response": 99,
+        "max_calls": 1
+      },
+      "first_error_counts": {
+        "unknown_order": 1,
+        "wrong_target": 19,
+        "final_result_mismatch": 14,
+        "state_mismatch": 12
+      },
+      "by_family": {
+        "already_cancelled": {
+          "tasks": 16,
+          "successes": 5
+        },
+        "cancel_by_attributes": {
+          "tasks": 17,
+          "successes": 8
+        },
+        "detail_by_id": {
+          "tasks": 17,
+          "successes": 17
+        },
+        "recover_query_timeout": {
+          "tasks": 16,
+          "successes": 7
+        },
+        "reject_shipped": {
+          "tasks": 17,
+          "successes": 8
+        },
+        "shipping_by_attributes": {
+          "tasks": 17,
+          "successes": 9
+        }
+      },
+      "peak_cuda_allocated_bytes": 191341056
+    },
+    "path": "agent_order/artifacts/mixture_t25_20261204"
+  },
+  {
+    "targeted_percent": 50,
+    "train": {
+      "base_weight_sha256": "6e09b97ae6bfb3e36a550d4c0e62b44d19d1f56ef7874fd7799adebef92eee88",
+      "training_data_sha256": "3568dd83499274df179ea1745e42d906f60608ee3e191d0898355b42c4288605",
+      "steps": 300,
+      "log_interval": 50,
+      "batch_size": 4,
+      "accumulation_steps": 1,
+      "effective_batch_size": 4,
+      "loss_normalization": "supervised shifted tokens across the whole accumulation group",
+      "sampler_seed": 20261204,
+      "processed_samples": 1200,
+      "processed_padded_tokens": 1843200,
+      "supervised_tokens": 162344,
+      "skipped_updates": 0,
+      "samples_per_second": 36.08226372911939,
+      "padded_tokens_per_second": 55422.357087927376,
+      "max_seq_len": 1536,
+      "sample_count": 1200,
+      "fixed_order": true,
+      "dtype": "fp16 autocast with GradScaler",
+      "learning_rate": 1e-06,
+      "remove_empty_think": false,
+      "loss_first": 0.015285954810678959,
+      "loss_last": 0.009318096563220024,
+      "loss_mean": 0.007974026523103627,
+      "seconds_total": 33.257336873561144,
+      "seconds_per_step_mean": 0.11062663466359178,
+      "seconds_per_step_median": 0.10824474692344666,
+      "peak_torch_allocated_bytes": 3974839808,
+      "peak_torch_allocated_mib": 3790.7,
+      "checkpoint_sha256": "06598888b28b570b636b5793f2241db65ed9cd87badaab2e40149edbb3cd44d5",
+      "strict_reload": true,
+      "tied_embeddings_after_reload": true
+    },
+    "evaluation": {
+      "source": "real_model_development_baseline",
+      "tasks": 100,
+      "successes": 50,
+      "success_rate": 0.5,
+      "termination_counts": {
+        "final_response": 99,
+        "max_calls": 1
+      },
+      "first_error_counts": {
+        "wrong_target": 23,
+        "final_result_mismatch": 15,
+        "state_mismatch": 11,
+        "unknown_order": 1
+      },
+      "by_family": {
+        "already_cancelled": {
+          "tasks": 16,
+          "successes": 3
+        },
+        "cancel_by_attributes": {
+          "tasks": 17,
+          "successes": 9
+        },
+        "detail_by_id": {
+          "tasks": 17,
+          "successes": 17
+        },
+        "recover_query_timeout": {
+          "tasks": 16,
+          "successes": 5
+        },
+        "reject_shipped": {
+          "tasks": 17,
+          "successes": 8
+        },
+        "shipping_by_attributes": {
+          "tasks": 17,
+          "successes": 8
+        }
+      },
+      "peak_cuda_allocated_bytes": 191341056
+    },
+    "path": "agent_order/artifacts/mixture_t50_20261204"
+  }
+]

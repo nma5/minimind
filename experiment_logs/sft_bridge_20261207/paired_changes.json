@@ -1,0 +1,70 @@
+{
+  "standard200": {
+    "improved_vs_control": [],
+    "regressed_vs_control": []
+  },
+  "baseline3": {
+    "improved_vs_control": [],
+    "regressed_vs_control": []
+  },
+  "paraphrase3": {
+    "improved_vs_control": [
+      "generalization_5000012_detail_by_id_paraphrase",
+      "generalization_5000060_detail_by_id_paraphrase",
+      "generalization_5000061_shipping_by_attributes_paraphrase"
+    ],
+    "regressed_vs_control": [
+      "generalization_5000508_already_cancelled_paraphrase"
+    ]
+  },
+  "candidates6": {
+    "improved_vs_control": [
+      "generalization_5000032_cancel_by_attributes_c6",
+      "generalization_5000061_shipping_by_attributes_c6",
+      "generalization_5000100_already_cancelled_c6",
+      "generalization_5000109_shipping_by_attributes_c6",
+      "generalization_5000863_recover_query_timeout_c6",
+      "generalization_5002228_cancel_by_attributes_c6",
+      "generalization_5002330_cancel_by_attributes_c6",
+      "generalization_5002603_recover_query_timeout_c6",
+      "generalization_5003010_already_cancelled_c6",
+      "generalization_5003459_reject_shipped_c6",
+      "generalization_5003719_recover_query_timeout_c6",
+      "generalization_5006417_reject_shipped_c6"
+    ],
+    "regressed_vs_control": [
+      "generalization_5000856_already_cancelled_c6"
+    ]
+  },
+  "candidates10": {
+    "improved_vs_control": [
+      "generalization_5000032_cancel_by_attributes_c10",
+      "generalization_5000074_cancel_by_attributes_c10",
+      "generalization_5000243_reject_shipped_c10",
+      "generalization_5000863_recover_query_timeout_c10",
+      "generalization_5001562_cancel_by_attributes_c10",
+      "generalization_5002139_reject_shipped_c10",
+      "generalization_5004691_recover_query_timeout_c10",
+      "generalization_5006417_reject_shipped_c10"
+    ],
+    "regressed_vs_control": [
+      "generalization_5000061_shipping_by_attributes_c10",
+      "generalization_5001792_already_cancelled_c10"
+    ]
+  },
+  "paraphrase10": {
+    "improved_vs_control": [
+      "generalization_5000012_detail_by_id_c10_paraphrase",
+      "generalization_5000032_cancel_by_attributes_c10_paraphrase",
+      "generalization_5000060_detail_by_id_c10_paraphrase",
+      "generalization_5000074_cancel_by_attributes_c10_paraphrase",
+      "generalization_5000243_reject_shipped_c10_paraphrase",
+      "generalization_5001562_cancel_by_attributes_c10_paraphrase",
+      "generalization_5002139_reject_shipped_c10_paraphrase",
+      "generalization_5006417_reject_shipped_c10_paraphrase"
+    ],
+    "regressed_vs_control": [
+      "generalization_5001792_already_cancelled_c10_paraphrase"
+    ]
+  }
+}

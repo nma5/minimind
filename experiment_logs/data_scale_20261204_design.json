@@ -1,0 +1,150 @@
+{
+  "sizes": [
+    1000,
+    3000,
+    10000
+  ],
+  "updates": 1000,
+  "batch_size": 4,
+  "sample_presentations_per_arm": 4000,
+  "learning_rate": 3e-06,
+  "seed": 20261204,
+  "nested": true,
+  "new_validation_frozen_before_training_sha256": "13a4e154bc9ac9e770f65d7e63cabb52275dc7c0ca49cde5836b47d33b255113",
+  "cross_split_audit": {
+    "train/old_validation": {
+      "group_overlap": 0,
+      "prompt_overlap": 0,
+      "state_overlap": 0,
+      "seed_overlap": 0
+    },
+    "train/fresh_validation": {
+      "group_overlap": 0,
+      "prompt_overlap": 0,
+      "state_overlap": 0,
+      "seed_overlap": 0
+    },
+    "train/test_metadata": {
+      "group_overlap": 0,
+      "prompt_overlap": 0,
+      "state_overlap": 0,
+      "seed_overlap": 0
+    },
+    "old_validation/fresh_validation": {
+      "group_overlap": 0,
+      "prompt_overlap": 0,
+      "state_overlap": 0,
+      "seed_overlap": 0
+    },
+    "old_validation/test_metadata": {
+      "group_overlap": 0,
+      "prompt_overlap": 0,
+      "state_overlap": 0,
+      "seed_overlap": 0
+    },
+    "fresh_validation/test_metadata": {
+      "group_overlap": 0,
+      "prompt_overlap": 0,
+      "state_overlap": 0,
+      "seed_overlap": 0
+    }
+  },
+  "training_token_qa": {
+    "samples": 10000,
+    "min_tokens": 992,
+    "p50_tokens": 1161,
+    "p95_tokens": 1329,
+    "max_tokens": 1340,
+    "mean_supervised_tokens": 132.1905,
+    "samples_over_1024_tokens": 8333,
+    "all_replayed_success": true,
+    "assistant_only_labels_verified": true,
+    "final_answer_preserved": true,
+    "truncated_samples": 0
+  },
+  "fresh_validation_qa": {
+    "samples": 100,
+    "min_tokens": 996,
+    "p50_tokens": 1161,
+    "p95_tokens": 1327,
+    "max_tokens": 1333,
+    "mean_supervised_tokens": 131.89,
+    "samples_over_1024_tokens": 83,
+    "all_replayed_success": true,
+    "assistant_only_labels_verified": true,
+    "final_answer_preserved": true,
+    "truncated_samples": 0
+  },
+  "request_mismatch_filtered": 26,
+  "datasets": {
+    "1000": {
+      "file_sha256": {
+        "train_sft.jsonl": "541011a79ed0825f3a2b73732b3d63d596a6e25852e2aa8392b3a789e5741f7a"
+      },
+      "splits": {
+        "train": {
+          "max_tokens": 1340
+        }
+      },
+      "samples": 1000,
+      "families": {
+        "detail_by_id": 167,
+        "shipping_by_attributes": 167,
+        "cancel_by_attributes": 167,
+        "reject_shipped": 167,
+        "already_cancelled": 166,
+        "recover_query_timeout": 166
+      },
+      "independent_states": 1000,
+      "unique_attribute_groups": 807
+    },
+    "3000": {
+      "file_sha256": {
+        "train_sft.jsonl": "e4929a5ddd509a74db8fdb7a93fa9b2bb2d6b02679b98cd402825112729fd9c0"
+      },
+      "splits": {
+        "train": {
+          "max_tokens": 1340
+        }
+      },
+      "samples": 3000,
+      "families": {
+        "detail_by_id": 500,
+        "shipping_by_attributes": 500,
+        "cancel_by_attributes": 500,
+        "reject_shipped": 500,
+        "already_cancelled": 500,
+        "recover_query_timeout": 500
+      },
+      "independent_states": 3000,
+      "unique_attribute_groups": 1714
+    },
+    "10000": {
+      "file_sha256": {
+        "train_sft.jsonl": "f74a4a75c4196a0130c3e641416a813235bb3df24a292c17ba7eb4428e0aba2c"
+      },
+      "splits": {
+        "train": {
+          "max_tokens": 1340
+        }
+      },
+      "samples": 10000,
+      "families": {
+        "detail_by_id": 1667,
+        "shipping_by_attributes": 1667,
+        "cancel_by_attributes": 1667,
+        "reject_shipped": 1667,
+        "already_cancelled": 1666,
+        "recover_query_timeout": 1666
+      },
+      "independent_states": 10000,
+      "unique_attribute_groups": 2693
+    }
+  },
+  "limitations": [
+    "shared templates and tool schema",
+    "fixed update/sample/padded-token budget, supervised tokens differ",
+    "10000 arm sees 4000 distinct samples, not all 10000",
+    "fresh validation synthetic, not real-business or final test"
+  ]
+}

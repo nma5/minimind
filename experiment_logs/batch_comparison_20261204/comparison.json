@@ -1,0 +1,168 @@
+[
+  {
+    "batch": 1,
+    "accumulation": 4,
+    "train": {
+      "base_weight_sha256": "6e09b97ae6bfb3e36a550d4c0e62b44d19d1f56ef7874fd7799adebef92eee88",
+      "training_data_sha256": "698d735075922c796a2af553de1c0500b1f2dfc54445ffc33b5c1640724f0879",
+      "steps": 300,
+      "log_interval": 50,
+      "batch_size": 1,
+      "accumulation_steps": 4,
+      "effective_batch_size": 4,
+      "loss_normalization": "supervised shifted tokens across the whole accumulation group",
+      "sampler_seed": 20261204,
+      "processed_samples": 1200,
+      "processed_padded_tokens": 1843200,
+      "supervised_tokens": 158620,
+      "skipped_updates": 0,
+      "samples_per_second": 20.030151945475385,
+      "padded_tokens_per_second": 30766.313388250193,
+      "max_seq_len": 1536,
+      "sample_count": 1000,
+      "fixed_order": false,
+      "dtype": "fp16 autocast with GradScaler",
+      "learning_rate": 3e-06,
+      "remove_empty_think": false,
+      "loss_first": 0.003283566873153122,
+      "loss_last": 0.0017411402788613333,
+      "loss_mean": 0.008124342860913654,
+      "seconds_total": 59.90968032926321,
+      "seconds_per_step_mean": 0.1993847727092604,
+      "seconds_per_step_median": 0.19542362168431282,
+      "peak_torch_allocated_bytes": 1970452992,
+      "peak_torch_allocated_mib": 1879.17,
+      "checkpoint_sha256": "53db71934d1409c6d87bd54453f0f6caade3358c4b41e4a8e92b8718e12e0c3a",
+      "strict_reload": true,
+      "tied_embeddings_after_reload": true
+    },
+    "evaluation": {
+      "source": "real_model_development_baseline",
+      "tasks": 100,
+      "successes": 53,
+      "success_rate": 0.53,
+      "termination_counts": {
+        "final_response": 100
+      },
+      "first_error_counts": {
+        "wrong_target": 18,
+        "state_mismatch": 12,
+        "final_result_mismatch": 17
+      },
+      "by_family": {
+        "already_cancelled": {
+          "tasks": 16,
+          "successes": 3
+        },
+        "cancel_by_attributes": {
+          "tasks": 17,
+          "successes": 9
+        },
+        "detail_by_id": {
+          "tasks": 17,
+          "successes": 17
+        },
+        "recover_query_timeout": {
+          "tasks": 16,
+          "successes": 8
+        },
+        "reject_shipped": {
+          "tasks": 17,
+          "successes": 11
+        },
+        "shipping_by_attributes": {
+          "tasks": 17,
+          "successes": 5
+        }
+      },
+      "peak_cuda_allocated_bytes": 191364608
+    },
+    "train_dir": "agent_order/artifacts/paired_b1_a4_300_20261204",
+    "eval_dir": "agent_order/artifacts/paired_b1_a4_300_20261204_validation100",
+    "base_fail_to_success": 10,
+    "base_success_to_fail": 14
+  },
+  {
+    "batch": 4,
+    "accumulation": 1,
+    "train": {
+      "base_weight_sha256": "6e09b97ae6bfb3e36a550d4c0e62b44d19d1f56ef7874fd7799adebef92eee88",
+      "training_data_sha256": "698d735075922c796a2af553de1c0500b1f2dfc54445ffc33b5c1640724f0879",
+      "steps": 300,
+      "log_interval": 50,
+      "batch_size": 4,
+      "accumulation_steps": 1,
+      "effective_batch_size": 4,
+      "loss_normalization": "supervised shifted tokens across the whole accumulation group",
+      "sampler_seed": 20261204,
+      "processed_samples": 1200,
+      "processed_padded_tokens": 1843200,
+      "supervised_tokens": 158620,
+      "skipped_updates": 0,
+      "samples_per_second": 36.2666889837367,
+      "padded_tokens_per_second": 55705.63427901958,
+      "max_seq_len": 1536,
+      "sample_count": 1000,
+      "fixed_order": false,
+      "dtype": "fp16 autocast with GradScaler",
+      "learning_rate": 3e-06,
+      "remove_empty_think": false,
+      "loss_first": 0.00328356702812016,
+      "loss_last": 0.0017867671558633447,
+      "loss_mean": 0.00812167550320737,
+      "seconds_total": 33.0882149329409,
+      "seconds_per_step_mean": 0.11008049717793862,
+      "seconds_per_step_median": 0.10768286231905222,
+      "peak_torch_allocated_bytes": 3974344192,
+      "peak_torch_allocated_mib": 3790.23,
+      "checkpoint_sha256": "224e481bf7bc0adb1014c49ec0a870adab378753327dd292dbcfc621d5f69a10",
+      "strict_reload": true,
+      "tied_embeddings_after_reload": true
+    },
+    "evaluation": {
+      "source": "real_model_development_baseline",
+      "tasks": 100,
+      "successes": 53,
+      "success_rate": 0.53,
+      "termination_counts": {
+        "final_response": 100
+      },
+      "first_error_counts": {
+        "wrong_target": 18,
+        "state_mismatch": 12,
+        "final_result_mismatch": 17
+      },
+      "by_family": {
+        "already_cancelled": {
+          "tasks": 16,
+          "successes": 3
+        },
+        "cancel_by_attributes": {
+          "tasks": 17,
+          "successes": 9
+        },
+        "detail_by_id": {
+          "tasks": 17,
+          "successes": 17
+        },
+        "recover_query_timeout": {
+          "tasks": 16,
+          "successes": 8
+        },
+        "reject_shipped": {
+          "tasks": 17,
+          "successes": 11
+        },
+        "shipping_by_attributes": {
+          "tasks": 17,
+          "successes": 5
+        }
+      },
+      "peak_cuda_allocated_bytes": 191364608
+    },
+    "train_dir": "agent_order/artifacts/paired_b4_a1_300_20261204",
+    "eval_dir": "agent_order/artifacts/paired_b4_a1_300_20261204_validation100",
+    "base_fail_to_success": 10,
+    "base_success_to_fail": 14
+  }
+]

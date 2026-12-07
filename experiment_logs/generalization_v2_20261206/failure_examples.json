@@ -1,0 +1,1247 @@
+[
+  {
+    "condition": "paraphrase3",
+    "task_id": "generalization_5000012_detail_by_id_paraphrase",
+    "prompt": "麻烦调出编号为O1369的订单详情。",
+    "target": "O1369",
+    "first_entity": "O1369",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 4,
+      "type": "state_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O1369\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O1369\"}}</tool_call>",
+      "{\"order_id\":\"O1369\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase3",
+    "task_id": "generalization_5000060_detail_by_id_paraphrase",
+    "prompt": "订单号是O7882，帮我查查它的详情。",
+    "target": "O7882",
+    "first_entity": "O7815",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O7815\"}}</tool_call>",
+      "{\"order_id\":\"O7815\",\"outcome\":\"not_cancellable\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase3",
+    "task_id": "generalization_5000061_shipping_by_attributes_paraphrase",
+    "prompt": "帮我跟进一下2026-08-01订购的白色衬衫的配送情况。",
+    "target": "O7570",
+    "first_entity": "O7570",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 4,
+      "type": "state_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O7570\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O7570\"}}</tool_call>",
+      "{\"order_id\":\"O7570\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase3",
+    "task_id": "generalization_5000074_cancel_by_attributes_paraphrase",
+    "prompt": "替我撤销那笔灰色背包订单，下单日期是2026-03-25。",
+    "target": "O5354",
+    "first_entity": "O7049",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "state_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O7049\"}}</tool_call>",
+      "{\"order_id\":\"O7049\",\"outcome\":\"not_cancellable\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase3",
+    "task_id": "generalization_5000306_detail_by_id_paraphrase",
+    "prompt": "替我看一下O2087订单的商品、下单日期和状态。",
+    "target": "O2087",
+    "first_entity": "O9929",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O9929\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O9929\"}}</tool_call>",
+      "{\"order_id\":\"O9929\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase3",
+    "task_id": "generalization_5000324_detail_by_id_paraphrase",
+    "prompt": "能把O2748这笔订单的信息查给我吗？",
+    "target": "O2748",
+    "first_entity": "O4047",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O4047\"}}</tool_call>",
+      "{\"order_id\":\"O4047\",\"outcome\":\"not_cancellable\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates6",
+    "task_id": "generalization_5000007_shipping_by_attributes_c6",
+    "prompt": "请查询物流我在2026-01-09下单的蓝色外套订单。",
+    "target": "O2140",
+    "first_entity": "O4558",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_shipping_status\",\"arguments\":{\"order_id\":\"O4558\"}}</tool_call>",
+      "{\"order_id\":\"O4558\",\"outcome\":\"shipping\",\"data\":{\"shipping_status\":\"cancelled\"}}"
+    ]
+  },
+  {
+    "condition": "candidates6",
+    "task_id": "generalization_5000032_cancel_by_attributes_c6",
+    "prompt": "请取消我在2026-11-10下单的灰色背包订单。",
+    "target": "O4952",
+    "first_entity": "O3413",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O3413\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O3413\"}}</tool_call>",
+      "{\"order_id\":\"O3413\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates6",
+    "task_id": "generalization_5000061_shipping_by_attributes_c6",
+    "prompt": "请查询物流我在2026-08-01下单的白色衬衫订单。",
+    "target": "O7570",
+    "first_entity": "O4521",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_shipping_status\",\"arguments\":{\"order_id\":\"O4521\"}}</tool_call>",
+      "{\"order_id\":\"O4521\",\"outcome\":\"shipping\",\"data\":{\"shipping_status\":\"in_transit\"}}"
+    ]
+  },
+  {
+    "condition": "candidates6",
+    "task_id": "generalization_5000074_cancel_by_attributes_c6",
+    "prompt": "请取消我在2026-03-25下单的灰色背包订单。",
+    "target": "O5354",
+    "first_entity": "O2667",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O2667\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O2667\"}}</tool_call>",
+      "{\"order_id\":\"O2667\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates6",
+    "task_id": "generalization_5000100_already_cancelled_c6",
+    "prompt": "请取消我在2026-11-10下单的灰色背包订单。",
+    "target": "O1482",
+    "first_entity": "O7900",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O7900\"}}</tool_call>",
+      "{\"order_id\":\"O7900\",\"outcome\":\"already_cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates6",
+    "task_id": "generalization_5000103_shipping_by_attributes_c6",
+    "prompt": "请查询物流我在2026-11-01下单的蓝色外套订单。",
+    "target": "O6074",
+    "first_entity": "O3107",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_shipping_status\",\"arguments\":{\"order_id\":\"O3107\"}}</tool_call>",
+      "{\"order_id\":\"O3107\",\"outcome\":\"shipping\",\"data\":{\"shipping_status\":\"not_shipped\"}}"
+    ]
+  },
+  {
+    "condition": "candidates6",
+    "task_id": "generalization_5000109_shipping_by_attributes_c6",
+    "prompt": "请查询物流我在2026-11-06下单的蓝色外套订单。",
+    "target": "O5944",
+    "first_entity": "O7022",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_shipping_status\",\"arguments\":{\"order_id\":\"O7022\"}}</tool_call>",
+      "{\"order_id\":\"O7022\",\"outcome\":\"shipping\",\"data\":{\"shipping_status\":\"not_shipped\"}}"
+    ]
+  },
+  {
+    "condition": "candidates6",
+    "task_id": "generalization_5000508_already_cancelled_c6",
+    "prompt": "请取消我在2026-04-07下单的蓝色外套订单。",
+    "target": "O1299",
+    "first_entity": "O4869",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O4869\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O4869\"}}</tool_call>",
+      "{\"order_id\":\"O4869\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates6",
+    "task_id": "generalization_5000863_recover_query_timeout_c6",
+    "prompt": "请取消我在2026-08-10下单的灰色背包订单。",
+    "target": "O1825",
+    "first_entity": "O3995",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 4,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O3995\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O3995\"}}</tool_call>",
+      "{\"order_id\":\"O3995\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates6",
+    "task_id": "generalization_5001792_already_cancelled_c6",
+    "prompt": "请取消我在2026-05-28下单的白色衬衫订单。",
+    "target": "O6911",
+    "first_entity": "O5341",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O5341\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O5341\"}}</tool_call>",
+      "{\"order_id\":\"O5341\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates6",
+    "task_id": "generalization_5002330_cancel_by_attributes_c6",
+    "prompt": "请取消我在2026-09-26下单的蓝色外套订单。",
+    "target": "O6798",
+    "first_entity": "O8705",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "state_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O8705\"}}</tool_call>",
+      "{\"order_id\":\"O8705\",\"outcome\":\"already_cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates6",
+    "task_id": "generalization_5003010_already_cancelled_c6",
+    "prompt": "请取消我在2026-03-27下单的灰色背包订单。",
+    "target": "O5023",
+    "first_entity": "O5868",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O5868\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O5868\"}}</tool_call>",
+      "{\"order_id\":\"O5868\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates6",
+    "task_id": "generalization_5003459_reject_shipped_c6",
+    "prompt": "请取消我在2026-08-10下单的灰色背包订单。",
+    "target": "O7510",
+    "first_entity": "O7073",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O7073\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O7073\"}}</tool_call>",
+      "{\"order_id\":\"O7073\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates6",
+    "task_id": "generalization_5003719_recover_query_timeout_c6",
+    "prompt": "请取消我在2026-12-05下单的白色衬衫订单。",
+    "target": "O9052",
+    "first_entity": "O7425",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 4,
+      "type": "state_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O7425\"}}</tool_call>",
+      "{\"order_id\":\"O7425\",\"outcome\":\"already_cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates6",
+    "task_id": "generalization_5004691_recover_query_timeout_c6",
+    "prompt": "请取消我在2026-03-25下单的灰色背包订单。",
+    "target": "O5293",
+    "first_entity": "O7187",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 4,
+      "type": "state_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O7187\"}}</tool_call>",
+      "{\"order_id\":\"O7187\",\"outcome\":\"already_cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates6",
+    "task_id": "generalization_5006417_reject_shipped_c6",
+    "prompt": "请取消我在2026-04-07下单的蓝色外套订单。",
+    "target": "O5228",
+    "first_entity": "O8807",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O8807\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O8807\"}}</tool_call>",
+      "{\"order_id\":\"O8807\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5000007_shipping_by_attributes_c10",
+    "prompt": "请查询物流我在2026-01-09下单的蓝色外套订单。",
+    "target": "O2140",
+    "first_entity": "O3056",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 2,
+      "type": "unknown_order"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O3056\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O7030\"}}</tool_call>",
+      "{\"order_id\":\"O7030\",\"outcome\":\"already_cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5000032_cancel_by_attributes_c10",
+    "prompt": "请取消我在2026-11-10下单的灰色背包订单。",
+    "target": "O4952",
+    "first_entity": "O2481",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "state_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O2481\"}}</tool_call>",
+      "{\"order_id\":\"O2481\",\"outcome\":\"already_cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5000061_shipping_by_attributes_c10",
+    "prompt": "请查询物流我在2026-08-01下单的白色衬衫订单。",
+    "target": "O7570",
+    "first_entity": "O9076",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_shipping_status\",\"arguments\":{\"order_id\":\"O9076\"}}</tool_call>",
+      "{\"order_id\":\"O9076\",\"outcome\":\"shipping\",\"data\":{\"shipping_status\":\"not_shipped\"}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5000074_cancel_by_attributes_c10",
+    "prompt": "请取消我在2026-03-25下单的灰色背包订单。",
+    "target": "O5354",
+    "first_entity": "O8042",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O8042\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O8042\"}}</tool_call>",
+      "{\"order_id\":\"O8042\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5000100_already_cancelled_c10",
+    "prompt": "请取消我在2026-11-10下单的灰色背包订单。",
+    "target": "O1482",
+    "first_entity": "O6647",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O6647\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O6647\"}}</tool_call>",
+      "{\"order_id\":\"O6647\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5000103_shipping_by_attributes_c10",
+    "prompt": "请查询物流我在2026-11-01下单的蓝色外套订单。",
+    "target": "O6074",
+    "first_entity": "O6036",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_shipping_status\",\"arguments\":{\"order_id\":\"O6036\"}}</tool_call>",
+      "{\"order_id\":\"O6036\",\"outcome\":\"shipping\",\"data\":{\"shipping_status\":\"in_transit\"}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5000109_shipping_by_attributes_c10",
+    "prompt": "请查询物流我在2026-11-06下单的蓝色外套订单。",
+    "target": "O5944",
+    "first_entity": "O7022",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_shipping_status\",\"arguments\":{\"order_id\":\"O7022\"}}</tool_call>",
+      "{\"order_id\":\"O7022\",\"outcome\":\"shipping\",\"data\":{\"shipping_status\":\"not_shipped\"}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5000127_shipping_by_attributes_c10",
+    "prompt": "请查询物流我在2026-06-17下单的白色衬衫订单。",
+    "target": "O7872",
+    "first_entity": "O3521",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_shipping_status\",\"arguments\":{\"order_id\":\"O3521\"}}</tool_call>",
+      "{\"order_id\":\"O3521\",\"outcome\":\"shipping\",\"data\":{\"shipping_status\":\"cancelled\"}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5000243_reject_shipped_c10",
+    "prompt": "请取消我在2026-05-28下单的白色衬衫订单。",
+    "target": "O4790",
+    "first_entity": "O6722",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O6722\"}}</tool_call>",
+      "{\"order_id\":\"O6736\",\"outcome\":\"not_cancellable\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5000508_already_cancelled_c10",
+    "prompt": "请取消我在2026-04-07下单的蓝色外套订单。",
+    "target": "O1299",
+    "first_entity": "O5526",
+    "termination": "protocol_error",
+    "first_error": {
+      "turn": 2,
+      "type": "unknown_order"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O5526\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O5526\"}}</tool_call>",
+      "{\"order_id\":\"O5526\"}}</tool_call>"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5000863_recover_query_timeout_c10",
+    "prompt": "请取消我在2026-08-10下单的灰色背包订单。",
+    "target": "O1825",
+    "first_entity": "O6159",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 4,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O6159\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O6159\"}}</tool_call>",
+      "{\"order_id\":\"O6159\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5001562_cancel_by_attributes_c10",
+    "prompt": "请取消我在2026-05-28下单的白色衬衫订单。",
+    "target": "O8549",
+    "first_entity": "O5792",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O5792\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O5792\"}}</tool_call>",
+      "{\"order_id\":\"O5792\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5001792_already_cancelled_c10",
+    "prompt": "请取消我在2026-05-28下单的白色衬衫订单。",
+    "target": "O6911",
+    "first_entity": "O5341",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O5341\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O5341\"}}</tool_call>",
+      "{\"order_id\":\"O5341\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5002228_cancel_by_attributes_c10",
+    "prompt": "请取消我在2026-10-12下单的白色衬衫订单。",
+    "target": "O3142",
+    "first_entity": "O6272",
+    "termination": "protocol_error",
+    "first_error": {
+      "turn": 3,
+      "type": "invalid_final_json"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O6272\"}}</tool_call>",
+      "{\"order_id\":\"O6272\",\"outcome\":\"shipped\",\"data\":{\"product\":\"绿色水\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5002330_cancel_by_attributes_c10",
+    "prompt": "请取消我在2026-09-26下单的蓝色外套订单。",
+    "target": "O6798",
+    "first_entity": "O6191",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O6191\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O6191\"}}</tool_call>",
+      "{\"order_id\":\"O6191\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5002603_recover_query_timeout_c10",
+    "prompt": "请取消我在2026-09-26下单的蓝色外套订单。",
+    "target": "O5561",
+    "first_entity": "O3823",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 4,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O3823\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O3823\"}}</tool_call>",
+      "{\"order_id\":\"O3823\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5003010_already_cancelled_c10",
+    "prompt": "请取消我在2026-03-27下单的灰色背包订单。",
+    "target": "O5023",
+    "first_entity": "O5868",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O5868\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O5868\"}}</tool_call>",
+      "{\"order_id\":\"O5868\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5003431_recover_query_timeout_c10",
+    "prompt": "请取消我在2026-10-12下单的白色衬衫订单。",
+    "target": "O6365",
+    "first_entity": "O2935",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 4,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O2935\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O2935\"}}</tool_call>",
+      "{\"order_id\":\"O2935\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5003459_reject_shipped_c10",
+    "prompt": "请取消我在2026-08-10下单的灰色背包订单。",
+    "target": "O7510",
+    "first_entity": "O6022",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O6022\"}}</tool_call>",
+      "{\"order_id\":\"O6022\",\"outcome\":\"already_cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5003719_recover_query_timeout_c10",
+    "prompt": "请取消我在2026-12-05下单的白色衬衫订单。",
+    "target": "O9052",
+    "first_entity": "O1235",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 4,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O1235\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O1235\"}}</tool_call>",
+      "{\"order_id\":\"O1235\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5004691_recover_query_timeout_c10",
+    "prompt": "请取消我在2026-03-25下单的灰色背包订单。",
+    "target": "O5293",
+    "first_entity": "O9560",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 4,
+      "type": "state_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O9560\"}}</tool_call>",
+      "{\"order_id\":\"O9560\",\"outcome\":\"already_cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "candidates10",
+    "task_id": "generalization_5006417_reject_shipped_c10",
+    "prompt": "请取消我在2026-04-07下单的蓝色外套订单。",
+    "target": "O5228",
+    "first_entity": "O9412",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O9412\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O9412\"}}</tool_call>",
+      "{\"order_id\":\"O9412\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5000007_shipping_by_attributes_c10_paraphrase",
+    "prompt": "我买的蓝色外套，下单时间2026-01-09，现在物流怎么样？",
+    "target": "O2140",
+    "first_entity": "O3056",
+    "termination": "protocol_error",
+    "first_error": {
+      "turn": 2,
+      "type": "unknown_order"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O3056\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O3056\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O3056\"}}</tool_call>",
+      "{\"order_id\":\"O3056\"}}</tool_call>"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5000012_detail_by_id_c10_paraphrase",
+    "prompt": "麻烦调出编号为O1369的订单详情。",
+    "target": "O1369",
+    "first_entity": "O5695",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O5695\"}}</tool_call>",
+      "{\"order_id\":\"O5695\",\"outcome\":\"already_cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5000032_cancel_by_attributes_c10_paraphrase",
+    "prompt": "我2026-11-10订的灰色背包不想要了，麻烦取消订单。",
+    "target": "O4952",
+    "first_entity": "O2481",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "state_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O2481\"}}</tool_call>",
+      "{\"order_id\":\"O2481\",\"outcome\":\"already_cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5000060_detail_by_id_c10_paraphrase",
+    "prompt": "订单号是O7882，帮我查查它的详情。",
+    "target": "O7882",
+    "first_entity": "O5076",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O5076\"}}</tool_call>",
+      "{\"order_id\":\"O5076\",\"outcome\":\"not_cancellable\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5000061_shipping_by_attributes_c10_paraphrase",
+    "prompt": "帮我跟进一下2026-08-01订购的白色衬衫的配送情况。",
+    "target": "O7570",
+    "first_entity": "O9076",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O9076\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O9076\"}}</tool_call>",
+      "{\"order_id\":\"O9076\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5000074_cancel_by_attributes_c10_paraphrase",
+    "prompt": "替我撤销那笔灰色背包订单，下单日期是2026-03-25。",
+    "target": "O5354",
+    "first_entity": "O8042",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O8042\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O8042\"}}</tool_call>",
+      "{\"order_id\":\"O8042\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5000100_already_cancelled_c10_paraphrase",
+    "prompt": "我2026-11-10订的灰色背包不想要了，麻烦取消订单。",
+    "target": "O1482",
+    "first_entity": "O6647",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O6647\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O6647\"}}</tool_call>",
+      "{\"order_id\":\"O6647\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5000103_shipping_by_attributes_c10_paraphrase",
+    "prompt": "想查一下那笔蓝色外套的物流，是2026-11-01下的单。",
+    "target": "O6074",
+    "first_entity": "O3107",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_shipping_status\",\"arguments\":{\"order_id\":\"O3107\"}}</tool_call>",
+      "{\"order_id\":\"O3107\",\"outcome\":\"shipping\",\"data\":{\"shipping_status\":\"not_shipped\"}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5000109_shipping_by_attributes_c10_paraphrase",
+    "prompt": "2026-11-06买的蓝色外套发到哪儿了？帮我查物流。",
+    "target": "O5944",
+    "first_entity": "O7022",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_shipping_status\",\"arguments\":{\"order_id\":\"O7022\"}}</tool_call>",
+      "{\"order_id\":\"O7022\",\"outcome\":\"shipping\",\"data\":{\"shipping_status\":\"not_shipped\"}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5000127_shipping_by_attributes_c10_paraphrase",
+    "prompt": "请看一下我的白色衬衫订单物流，购买日期是2026-06-17。",
+    "target": "O7872",
+    "first_entity": "O3521",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O3521\"}}</tool_call>",
+      "{\"order_id\":\"O3521\",\"outcome\":\"already_cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5000243_reject_shipped_c10_paraphrase",
+    "prompt": "我2026-05-28订的白色衬衫不想要了，麻烦取消订单。",
+    "target": "O4790",
+    "first_entity": "O5082",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O5082\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O5082\"}}</tool_call>",
+      "{\"order_id\":\"O5082\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5000306_detail_by_id_c10_paraphrase",
+    "prompt": "替我看一下O2087订单的商品、下单日期和状态。",
+    "target": "O2087",
+    "first_entity": "O5801",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O5801\"}}</tool_call>",
+      "{\"order_id\":\"O5774\",\"outcome\":\"not_cancellable\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5000324_detail_by_id_c10_paraphrase",
+    "prompt": "能把O2748这笔订单的信息查给我吗？",
+    "target": "O2748",
+    "first_entity": "O5077",
+    "termination": "max_calls",
+    "first_error": {
+      "turn": 2,
+      "type": "unknown_order"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O5077\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O5077\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O5077\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O5077\"}}</tool_call>"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5000508_already_cancelled_c10_paraphrase",
+    "prompt": "替我撤销那笔蓝色外套订单，下单日期是2026-04-07。",
+    "target": "O1299",
+    "first_entity": "O5526",
+    "termination": "protocol_error",
+    "first_error": {
+      "turn": 2,
+      "type": "unknown_order"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O5526\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O5526\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O5526\"}}</tool_call>",
+      "{\"order_id\":\"O5526\"}}</tool_call>"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5000863_recover_query_timeout_c10_paraphrase",
+    "prompt": "我2026-08-10订的灰色背包不想要了，麻烦取消订单。",
+    "target": "O1825",
+    "first_entity": "O6159",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 4,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O6159\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O6159\"}}</tool_call>",
+      "{\"order_id\":\"O6159\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5001562_cancel_by_attributes_c10_paraphrase",
+    "prompt": "我想取消白色衬衫，是2026-05-28购买的那一单。",
+    "target": "O8549",
+    "first_entity": "O5792",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O5792\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O5792\"}}</tool_call>",
+      "{\"order_id\":\"O5792\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5001792_already_cancelled_c10_paraphrase",
+    "prompt": "2026-05-28下单的白色衬衫，能帮我把订单取消吗？",
+    "target": "O6911",
+    "first_entity": "O5341",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O5341\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O5341\"}}</tool_call>",
+      "{\"order_id\":\"O5341\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5002115_reject_shipped_c10_paraphrase",
+    "prompt": "替我撤销那笔灰色背包订单，下单日期是2026-11-10。",
+    "target": "O1659",
+    "first_entity": "O5803",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O5803\"}}</tool_call>",
+      "{\"order_id\":\"O5803\",\"outcome\":\"already_cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5002228_cancel_by_attributes_c10_paraphrase",
+    "prompt": "2026-10-12下单的白色衬衫，能帮我把订单取消吗？",
+    "target": "O3142",
+    "first_entity": "O6272",
+    "termination": "protocol_error",
+    "first_error": {
+      "turn": 3,
+      "type": "invalid_tool_tags_or_mixed_output"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O6272\"}}</tool_call>",
+      "{\"order_id\":\"O6272\",\"outcome\":\"shipped\",\"data\":{\"product\":\"绿色水\",\"created_at\":\"2026-10-12\"}}</tool_call>"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5002330_cancel_by_attributes_c10_paraphrase",
+    "prompt": "请办理取消：商品蓝色外套，下单时间2026-09-26。",
+    "target": "O6798",
+    "first_entity": "O6191",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O6191\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O6191\"}}</tool_call>",
+      "{\"order_id\":\"O6191\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5002603_recover_query_timeout_c10_paraphrase",
+    "prompt": "替我撤销那笔蓝色外套订单，下单日期是2026-09-26。",
+    "target": "O5561",
+    "first_entity": "O3823",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 4,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O3823\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O3823\"}}</tool_call>",
+      "{\"order_id\":\"O3823\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5003431_recover_query_timeout_c10_paraphrase",
+    "prompt": "我想取消白色衬衫，是2026-10-12购买的那一单。",
+    "target": "O6365",
+    "first_entity": "O2935",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 4,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O2935\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O2935\"}}</tool_call>",
+      "{\"order_id\":\"O2935\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5003459_reject_shipped_c10_paraphrase",
+    "prompt": "2026-08-10下单的灰色背包，能帮我把订单取消吗？",
+    "target": "O7510",
+    "first_entity": "O6022",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "final_result_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O6022\"}}</tool_call>",
+      "{\"order_id\":\"O6022\",\"outcome\":\"already_cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5003719_recover_query_timeout_c10_paraphrase",
+    "prompt": "2026-12-05下单的白色衬衫，能帮我把订单取消吗？",
+    "target": "O9052",
+    "first_entity": "O1235",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 4,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O1235\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O1235\"}}</tool_call>",
+      "{\"order_id\":\"O1235\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5004691_recover_query_timeout_c10_paraphrase",
+    "prompt": "请办理取消：商品灰色背包，下单时间2026-03-25。",
+    "target": "O5293",
+    "first_entity": "O9560",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 4,
+      "type": "state_mismatch"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O9560\"}}</tool_call>",
+      "{\"order_id\":\"O9560\",\"outcome\":\"already_cancelled\",\"data\":{}}"
+    ]
+  },
+  {
+    "condition": "paraphrase10",
+    "task_id": "generalization_5006417_reject_shipped_c10_paraphrase",
+    "prompt": "请办理取消：商品蓝色外套，下单时间2026-04-07。",
+    "target": "O5228",
+    "first_entity": "O9412",
+    "termination": "final_response",
+    "first_error": {
+      "turn": 3,
+      "type": "wrong_target"
+    },
+    "outputs": [
+      "<tool_call>{\"name\":\"list_orders\",\"arguments\":{}}</tool_call>",
+      "<tool_call>{\"name\":\"get_order_detail\",\"arguments\":{\"order_id\":\"O9412\"}}</tool_call>",
+      "<tool_call>{\"name\":\"cancel_order\",\"arguments\":{\"order_id\":\"O9412\"}}</tool_call>",
+      "{\"order_id\":\"O9412\",\"outcome\":\"cancelled\",\"data\":{}}"
+    ]
+  }
+]
